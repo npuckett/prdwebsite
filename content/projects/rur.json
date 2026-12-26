@@ -248,5 +248,27 @@
         "caption": "Primus wearable devices"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/540",
+      "src": "assets/img/rur-dev-collars-960x540.webp",
+      "zoom": "assets/img/rur-dev-collars-1920x1079.webp",
+      "w": "960",
+      "h": "540",
+      "caption": "Wiring the collars",
+      "alt": "Workbench seen from above, with glowing pink and blue collars, circuit boards, and cables"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/rur-dev-fitting-960x720.webp",
+      "zoom": "assets/img/rur-dev-fitting-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Fitting a collar",
+      "alt": "Hands holding a lit collar and a small lit display against a dressmaking form"
+    }
   ]
 }

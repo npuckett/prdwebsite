@@ -142,5 +142,27 @@
         "alt": "Nine states of the round particle form on black, from almost all blue to almost all orange"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/pulse2-dev-desk-960x720.webp",
+      "zoom": "assets/img/pulse2-dev-desk-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Prototype on the desk",
+      "alt": "Two dark screens joined to make one square on a desk, showing a round blue form"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/pulse2-dev-setup-960x720.webp",
+      "zoom": "assets/img/pulse2-dev-setup-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Setting up in the gallery",
+      "alt": "The low blue screen on a gallery floor with its cables loose, beside a computer on a small desk"
+    }
   ]
 }

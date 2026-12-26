@@ -94,5 +94,27 @@
         "alt": "Wiring diagram linking a central control panel to valves, sensors and three green algae tanks"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "720/960",
+      "src": "assets/img/urban-algae-folly-dev-controls-720x960.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-controls-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Inside the control box",
+      "alt": "Open black control box with power supplies in a row above circuit boards and orange wiring"
+    },
+    {
+      "type": "image",
+      "aspect": "720/960",
+      "src": "assets/img/urban-algae-folly-dev-building-720x960.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-building-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "The canopy going up",
+      "alt": "White canopy frame on a tapered leg, with workers in high-visibility vests around it"
+    }
   ]
 }

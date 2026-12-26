@@ -127,5 +127,27 @@
         "caption": "Panel connectors seen from behind"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "720/960",
+      "src": "assets/img/dc-dev-prototype-720x960.webp",
+      "zoom": "assets/img/dc-dev-prototype-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "First lit prototype",
+      "alt": "One unit of three glowing light panels, two leaning together and one upright on top, in a dark workshop"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/dc-dev-markers-960x720.webp",
+      "zoom": "assets/img/dc-dev-markers-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Markers for calibrating the cameras",
+      "alt": "Sheets printed with black square markers, laid out on a wet sidewalk beside the shop window"
+    }
   ]
 }

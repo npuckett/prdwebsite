@@ -115,5 +115,27 @@
         "alt": "Chart of four coloured groups of sensors, each stepping down in order of delay"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/metafolly-dev-wall-960x720.webp",
+      "zoom": "assets/img/metafolly-dev-wall-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Wall test of a chain of nodes",
+      "alt": "Small circuit boards taped in a column on a white wall, with thin wires branching to sensors on either side"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/metafolly-dev-boards-960x720.webp",
+      "zoom": "assets/img/metafolly-dev-boards-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Finished circuit boards",
+      "alt": "Seven small green circuit boards laid out in two rows"
+    }
   ]
 }

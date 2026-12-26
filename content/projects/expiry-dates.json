@@ -123,17 +123,40 @@
         "w": "960",
         "h": "720",
         "alt": "Screen in a dark room showing a portrait, half in false colour, with the words You have 10,041 days left"
-      },
-      {
-        "type": "image",
-        "aspect": "2880/2160",
-        "src": "assets/img/expiry-dates-boards-960x720.webp",
-        "srcset": "assets/img/expiry-dates-boards-960x720.webp 1x, assets/img/expiry-dates-boards-1920x1440.webp 2x",
-        "zoom": "assets/img/expiry-dates-boards-2880x2160.webp",
-        "w": "960",
-        "h": "720",
-        "alt": "Back of a flip-dot display in a clear case, showing green circuit boards and looping wires"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/expiry-dates-dev-discs-960x720.webp",
+      "zoom": "assets/img/expiry-dates-dev-discs-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Loose flip discs on their mechanisms",
+      "alt": "Close view of rows of loose silver discs resting on black flip-dot mechanisms"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/expiry-dates-dev-case-960x720.webp",
+      "zoom": "assets/img/expiry-dates-dev-case-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "A display in its case, in the studio",
+      "alt": "Yellow and black flip-dot display lying in a clear case on a table"
+    },
+    {
+      "type": "image",
+      "aspect": "2880/2160",
+      "src": "assets/img/expiry-dates-boards-960x720.webp",
+      "srcset": "assets/img/expiry-dates-boards-960x720.webp 1x, assets/img/expiry-dates-boards-1920x1440.webp 2x",
+      "zoom": "assets/img/expiry-dates-boards-2880x2160.webp",
+      "w": "960",
+      "h": "720",
+      "alt": "Back of a flip-dot display in a clear case, showing green circuit boards and looping wires",
+      "caption": "Circuit boards behind a display"
+    }
   ]
 }

@@ -99,5 +99,27 @@
         "alt": "Plan of the antenna field, with a scanning line lighting one row in orange and people standing around the edge"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/pulse-v1-dev-antennae-960x720.webp",
+      "zoom": "assets/img/pulse-v1-dev-antennae-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Antennae before assembly",
+      "alt": "Bundles of thin black wire with white tips on a green cutting mat"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/pulse-v1-dev-cables-960x720.webp",
+      "zoom": "assets/img/pulse-v1-dev-cables-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Numbered cables for the antennae",
+      "alt": "Bundles of red, white and black cables with numbered plugs, spread over a table below a row of green circuit boards"
+    }
   ]
 }

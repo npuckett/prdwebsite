@@ -67,6 +67,8 @@ plus `/`, `/about`, and `/drawings`. `/tools` and
   height automatically from their `aspect`; the first row is the page's lead.
   Item types are `image`, `video` (self-hosted) and `vimeo` (`id`, `title`,
   `poster`; the player loads only on click).
+- `dev` — optional list of images of the work being made, shown small in a Dev
+  section under the main pictures. Same fields as an `image` in `media`.
 - `alt` (on a media item or drawing) — one plain sentence on what the picture or
   film shows, for visitors who can't see it. Without it the caption is used.
 

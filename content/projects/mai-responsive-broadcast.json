@@ -141,5 +141,27 @@
         "alt": "Left, a row of small circuit boards with ribbon cables. Right, a grey felt boot with a white tag at the top"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/583",
+      "src": "assets/img/mai-dev-feeds-960x583.webp",
+      "zoom": "assets/img/mai-dev-feeds-1920x1166.webp",
+      "w": "960",
+      "h": "583",
+      "caption": "Testing the camera feeds",
+      "alt": "Monitor showing a grid of camera views of one room, beside a laptop running switching software"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/mai-dev-cabling-960x720.webp",
+      "zoom": "assets/img/mai-dev-cabling-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Cameras and cabling on the bench",
+      "alt": "Video switcher joined by thick black cables to a long row of small cameras on a bench"
+    }
   ]
 }

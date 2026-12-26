@@ -74,16 +74,19 @@
         "w": "960",
         "h": "720",
         "alt": "Close view of clear plastic tubes and vessels lit by small red lights"
-      },
-      {
-        "type": "image",
-        "aspect": "4/3",
-        "src": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
-        "zoom": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
-        "w": "500",
-        "h": "375",
-        "alt": "Breadboard with clear LEDs, two of them lit red, wired to a circuit board with green terminals"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "4/3",
+      "src": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
+      "zoom": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
+      "w": "500",
+      "h": "375",
+      "alt": "Breadboard with clear LEDs, two of them lit red, wired to a circuit board with green terminals",
+      "caption": "Testing the LEDs"
+    }
   ]
 }

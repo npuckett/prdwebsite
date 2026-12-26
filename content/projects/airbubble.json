@@ -123,9 +123,7 @@
         "src": "assets/video/4VOZBH3JQdNgqQPClHpKil.mp4",
         "poster": "assets/img/6wf18UBKLcYg15jj8p2npR-1920x1080.webp",
         "alt": "Control screen with sliders beside a plan of the inflatable, its two sides highlighted in green and labelled with DMX channels"
-      }
-    ],
-    [
+      },
       {
         "type": "image",
         "aspect": "4/3",
@@ -135,17 +133,40 @@
         "w": "960",
         "h": "720",
         "alt": "Laptop showing the control software, outdoors in front of the inflatable"
-      },
-      {
-        "type": "image",
-        "aspect": "4/3",
-        "src": "assets/img/airbubble-bench-960x720.webp",
-        "srcset": "assets/img/airbubble-bench-960x720.webp 1x, assets/img/airbubble-bench-1920x1440.webp 2x",
-        "zoom": "assets/img/airbubble-bench-2880x2160.webp",
-        "w": "960",
-        "h": "720",
-        "alt": "Four clear-lidded sensor boxes, lit up and wired with yellow and blue cables to a network switch"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/659",
+      "src": "assets/img/airbubble-dev-controllers-960x659.webp",
+      "zoom": "assets/img/airbubble-dev-controllers-1920x1319.webp",
+      "w": "960",
+      "h": "659",
+      "caption": "The two light controllers, opened",
+      "alt": "Two grey boxes side by side with their lids off, each holding a black DMX512 decoder, a power supply and tightly packed cables"
+    },
+    {
+      "type": "image",
+      "aspect": "720/960",
+      "src": "assets/img/airbubble-dev-sensor-open-720x960.webp",
+      "zoom": "assets/img/airbubble-dev-sensor-open-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Inside a sensor box",
+      "alt": "Small open box holding a power adapter beside stacked circuit boards and a network cable"
+    },
+    {
+      "type": "image",
+      "aspect": "4/3",
+      "src": "assets/img/airbubble-bench-960x720.webp",
+      "srcset": "assets/img/airbubble-bench-960x720.webp 1x, assets/img/airbubble-bench-1920x1440.webp 2x",
+      "zoom": "assets/img/airbubble-bench-2880x2160.webp",
+      "w": "960",
+      "h": "720",
+      "alt": "Four clear-lidded sensor boxes, lit up and wired with yellow and blue cables to a network switch",
+      "caption": "Testing the sensor boxes"
+    }
   ]
 }

@@ -256,13 +256,32 @@ function projectDrawings(p, depth) {
   const shown = new Set(p.media.flat().map((m) => m.src));
   const items = drawingsFor(p.slug).filter((d) => !shown.has(d.src));
   if (!items.length) return '';
-  return `    <section class="drawings-block" id="drawings">
+  return `    <section class="page-block" id="drawings">
       <header>
         <h2>Drawings</h2>
         <a class="meta" href="${esc(link('/drawings', depth))}#${esc(p.slug)}">All drawings →</a>
       </header>
       <div class="tiles">
 ${items.map((it) => tile(it, depth)).join('\n')}
+      </div>
+    </section>`;
+}
+
+/** Photos of the work being made: one even row, each at its own shape. */
+function projectDev(p, depth) {
+  if (!p.dev || !p.dev.length) return '';
+  const photo = (item) => {
+    const img = `<img class="zoomable" data-zoom="${esc(asset(item.zoom || item.src, depth))}" src="${esc(asset(item.src, depth))}" width="${esc(item.w)}" height="${esc(item.h)}" style="aspect-ratio:${esc(item.aspect)}" alt="${esc(altText(item))}" loading="lazy" decoding="async" />`;
+    return `        <figure style="--r:${ratio(item.aspect).toFixed(4)}">
+          ${zoomButton(img)}${item.caption ? `\n          <figcaption>${item.caption}</figcaption>` : ''}
+        </figure>`;
+  };
+  return `    <section class="page-block" id="dev">
+      <header>
+        <h2>Dev</h2>
+      </header>
+      <div class="dev">
+${p.dev.map(photo).join('\n')}
       </div>
     </section>`;
 }
@@ -442,6 +461,7 @@ ${p.body.map((b) => `        <p>${b}</p>`).join('\n')}
       </div>
 ${gallery(p.media.slice(1), depth)}
     </div>
+${projectDev(p, depth)}
 ${projectDrawings(p, depth)}
 ${pager(p, depth)}`,
   });

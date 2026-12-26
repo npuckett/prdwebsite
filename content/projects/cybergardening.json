@@ -130,5 +130,27 @@
         "alt": "Close view of a petri dish of red gel with ridged grey-green growths"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/cybergarden-dev-joints-960x720.webp",
+      "zoom": "assets/img/cybergarden-dev-joints-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Measuring the joint angles",
+      "alt": "Robot arm on a wooden board, its two joints fitted with yellow paper discs marked around the edge"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/cybergarden-dev-suitcase-960x720.webp",
+      "zoom": "assets/img/cybergarden-dev-suitcase-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Robot parts packed for travel",
+      "alt": "Open suitcase packed with labelled servo motors, metal wheels, coiled wire and power supplies"
+    }
   ]
 }

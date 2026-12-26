@@ -442,7 +442,7 @@ figcaption {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.drawings-block {
+.page-block {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
   gap: 16px var(--gap);
@@ -450,26 +450,44 @@ figcaption {
   border-top: 1px solid var(--line);
 }
 
-.drawings-block {
+.page-block {
   margin-top: clamp(40px, 6vw, 96px);
 }
 
-.drawings-block > header {
+.page-block > header {
   display: grid;
   align-content: start;
   justify-items: start;
   gap: 4px;
 }
 
-.drawings-block h2 {
+.page-block h2 {
   font-size: clamp(20px, 2.2vw, 32px);
   font-weight: 400;
   letter-spacing: -0.015em;
   line-height: 1.1;
 }
 
-.drawings-block header a:hover {
+.page-block header a:hover {
   color: var(--fg);
+}
+
+/* Every photo gets the same height, which lets three 4:3 ones fill a row. */
+.dev {
+  --col: clamp(12px, 1.4vw, 22px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(20px, 2.4vw, 36px) var(--col);
+}
+
+.dev figure {
+  width: calc((100% - 2 * var(--col)) * var(--r) / 4.001);
+}
+
+.dev img {
+  width: 100%;
+  height: auto;
+  background: var(--tile);
 }
 
 /* --------------------------------------------------------------- project */
@@ -925,7 +943,7 @@ figcaption {
   .sheet--tools:not(.is-filtered) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .drawings-block {
+  .page-block {
     grid-template-columns: minmax(0, 1fr);
   }
   /* One column: text, pictures, then the credits. */
@@ -997,6 +1015,9 @@ figcaption {
   .tool.is-key h3,
   .tool.is-key:not(.has-media) p {
     font-size: 19px;
+  }
+  .dev figure {
+    width: calc((100% - var(--col)) * var(--r) / 2.668);
   }
   .tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));

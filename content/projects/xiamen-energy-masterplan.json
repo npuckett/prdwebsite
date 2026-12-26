@@ -109,5 +109,27 @@
         "alt": "The unlit white relief model, with hills, dense buildings and gaps where its sections meet"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/640",
+      "src": "assets/img/xiamen-dev-wiring-960x640.webp",
+      "zoom": "assets/img/xiamen-dev-wiring-1920x1280.webp",
+      "w": "960",
+      "h": "640",
+      "caption": "Wiring under the model",
+      "alt": "Tangle of clear wires with blue connectors under the raised white surface of the model"
+    },
+    {
+      "type": "image",
+      "aspect": "960/640",
+      "src": "assets/img/xiamen-dev-assembly-960x640.webp",
+      "zoom": "assets/img/xiamen-dev-assembly-1920x1280.webp",
+      "w": "960",
+      "h": "640",
+      "caption": "Wiring one section of the model",
+      "alt": "Two people from behind, working on a section of the model stood on its side"
+    }
   ]
 }

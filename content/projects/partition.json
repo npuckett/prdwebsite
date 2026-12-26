@@ -64,5 +64,17 @@
         "alt": "Flat cutting pattern of ten numbered units side by side, drawn in red and green lines"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/partition-dev-model-960x720.webp",
+      "zoom": "assets/img/partition-dev-model-1000x750.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Study model of the folded units",
+      "alt": "Black and white view of a white panel of interlocking units, each folded along curved lines"
+    }
   ]
 }
