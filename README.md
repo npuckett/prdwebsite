@@ -23,6 +23,7 @@ content/            the site's source of truth — edit these
   tools.json          tool types + every entry on the Tools page
   projects/*.json     one file per project page
   about.json
+  publications.json   papers, chapters and articles, tagged with projects
   drawings.json
   assets.json         url -> local path manifest (generated)
 assets/             images, video, fonts, CSS, JS — copied to dist/ verbatim
@@ -47,7 +48,7 @@ preserved:
 `/expiry-dates` `/stemcloud-1` `/robotic-folding` `/field-condition`
 `/cybergardening` `/flip-dot-research` `/fab-nodes` `/partition`
 
-plus `/`, `/about`, and `/drawings`. `/tools` and
+plus `/`, `/about`, and `/drawings`. `/publications`, `/tools` and
 `/kinect-research-framework` are new, as are `/dropceiling-controller` and
 `/dropceiling-lighting-control`.
 
@@ -93,6 +94,13 @@ Prev/next links follow that order.
 - `credits` — list of `{ role, name }`
 
 `featured` lists the tools that have a project page, in prev/next order.
+
+**Publications.** `publications.json` is a flat `items` list, shown newest
+first on `/publications` and filtered by `type` (one of `types`). `projects`
+lists the works a publication covers; each of those pages gets a Publications
+credit linking back to it, so don't write that credit by hand. `authors`,
+`editors`, `pages` and `link` are optional; use a DOI for `link` where one
+exists.
 
 **Drawings.** `drawings.json` is a flat `items` list. Give an item a
 `project` slug and it can be filtered by that project on `/drawings` and is

@@ -1,0 +1,259 @@
+{
+  "title": "Publications",
+  "lede": "Papers, book chapters and articles by Nick Puckett and collaborators, and books that feature the projects.",
+  "types": [
+    "Papers",
+    "Book chapters",
+    "Articles and catalogues",
+    "Projects in books"
+  ],
+  "items": [
+    {
+      "year": "2025",
+      "type": "Articles and catalogues",
+      "title": "Networked Light-Up Costumes",
+      "authors": [
+        "Kate Hartman",
+        "Nick Puckett",
+        "Adam Tindale",
+        "Juan Sulca"
+      ],
+      "venue": "Make: Magazine, Vol. 94",
+      "pages": "46",
+      "projects": [
+        "rur"
+      ]
+    },
+    {
+      "year": "2025",
+      "type": "Papers",
+      "title": "SOFT OBJECTS: Prototyping for Tactile Interpersonal Communication",
+      "authors": [
+        "Mona Safari",
+        "Kate Hartman",
+        "Nick Puckett"
+      ],
+      "venue": "Proceedings of the 2025 ACM Designing Interactive Systems Conference",
+      "pages": "331–346",
+      "link": "https://doi.org/10.1145/3715336.3735440"
+    },
+    {
+      "year": "2025",
+      "type": "Papers",
+      "title": "SYMBIONT: Designing Bioinspired Objects for Tactile Interpersonal Communication",
+      "authors": [
+        "Mona Safari",
+        "Kate Hartman",
+        "Nick Puckett"
+      ],
+      "venue": "Companion Publication of the 2025 ACM Designing Interactive Systems Conference",
+      "pages": "222–225",
+      "link": "https://doi.org/10.1145/3715668.3735614"
+    },
+    {
+      "year": "2024",
+      "type": "Papers",
+      "title": "Real-Time Generative Storytelling Through Tangible AI: An Experimental Paradigm for Spatial Computing and Human–AI Interaction",
+      "authors": [
+        "Shipra Balasubramani",
+        "Nick Puckett",
+        "Alexis Morris"
+      ],
+      "venue": "AMPS Proceedings Series 41.2, Society. Spaces. Screens",
+      "link": "https://amps-research.com/event/society-spaces-screens/schedule/places-pasts-presents-ii/real-time-generative-storytelling-through-tangible-ai-an-experimental-paradigm-for-spatial-computing-and-human-ai-interaction/"
+    },
+    {
+      "year": "2024",
+      "type": "Papers",
+      "title": "Context-specific Design Methods and Techniques for Developing Mixed Reality Retail Store Environments",
+      "authors": [
+        "Sunidhi Naik",
+        "Nick Puckett",
+        "Alexis Morris"
+      ],
+      "venue": "IEEE International Symposium on Mixed and Augmented Reality (ISMAR) Adjunct Proceedings",
+      "pages": "176–180",
+      "link": "https://doi.org/10.1109/ismar-adjunct64951.2024.00045"
+    },
+    {
+      "year": "2023",
+      "type": "Papers",
+      "title": "Designing Wearable Technology for Opera",
+      "authors": [
+        "Kate Hartman",
+        "Nick Puckett",
+        "Adam Tindale"
+      ],
+      "venue": "Proceedings of the 2023 ACM Designing Interactive Systems Conference",
+      "pages": "1411–1423",
+      "link": "https://doi.org/10.1145/3563657.3596113",
+      "projects": [
+        "rur"
+      ]
+    },
+    {
+      "year": "2020",
+      "type": "Papers",
+      "title": "Pulse V2",
+      "authors": [
+        "Nick Puckett"
+      ],
+      "venue": "Distributed Proximities: Proceedings of the 40th ACADIA Conference",
+      "pages": "188–191",
+      "link": "https://doi.org/10.52842/conf.acadia.2020.2.188",
+      "projects": [
+        "pulse2"
+      ]
+    },
+    {
+      "year": "2014",
+      "type": "Book chapters",
+      "title": "If Material is the New Software, then How do I Write it?",
+      "authors": [
+        "Nick Puckett"
+      ],
+      "venue": "Paradigms in Computing: Making, Machines, and Models for Design Agency in Architecture, eVolo Press",
+      "editors": [
+        "David Jason Gerber",
+        "Mariana Ibañez"
+      ],
+      "pages": "288–297",
+      "link": "https://actar.com/product/paradigms-in-computing/",
+      "projects": [
+        "responsive-polymers"
+      ]
+    },
+    {
+      "year": "2013",
+      "type": "Book chapters",
+      "title": "Designing Intelligence: DIY Robotics for Responsive Environments",
+      "authors": [
+        "Nick Puckett"
+      ],
+      "venue": "Inside Smartgeometry, Wiley",
+      "editors": [
+        "Brady Peters",
+        "Terry Peters"
+      ],
+      "pages": "176–185",
+      "link": "https://doi.org/10.1002/9781118653074.ch15",
+      "projects": [
+        "responsive-polymers",
+        "cybergardening",
+        "robotic-folding",
+        "xiamen-energy-masterplan"
+      ]
+    },
+    {
+      "year": "2012",
+      "type": "Articles and catalogues",
+      "title": "The Sideshow",
+      "authors": [
+        "Nick Puckett"
+      ],
+      "venue": "Fresh Punches: Experimental Architecture Exhibition Catalogue",
+      "editors": [
+        "Nathan Hume",
+        "Abigail Coover Hume",
+        "Paul Ruppert"
+      ],
+      "pages": "106"
+    },
+    {
+      "year": "2011",
+      "type": "Book chapters",
+      "title": "Material Animation: A New Interface to Custom Fabrication",
+      "authors": [
+        "Nick Puckett"
+      ],
+      "venue": "Fabricate: Making Digital Architecture, Riverside Architectural Press",
+      "editors": [
+        "Ruairi Glynn",
+        "Bob Sheil"
+      ],
+      "pages": "86–89",
+      "link": "https://doi.org/10.2307/j.ctt1tp3c6d.18",
+      "projects": [
+        "field-condition"
+      ]
+    },
+    {
+      "year": "2011",
+      "type": "Papers",
+      "title": "CyberGarden V4",
+      "authors": [
+        "Nick Puckett",
+        "Claudia Pasquero",
+        "Marco Poletto"
+      ],
+      "venue": "Integration Through Computation: Proceedings of the 31st ACADIA Conference",
+      "editors": [
+        "Joshua Taron"
+      ],
+      "projects": [
+        "cybergardening"
+      ]
+    },
+    {
+      "year": "2010",
+      "type": "Papers",
+      "title": "Explorations of agent-based simulation for architectural design",
+      "authors": [
+        "Nick Puckett"
+      ],
+      "venue": "Symposium on Simulation for Architecture and Urban Design, Spring Simulation Multiconference",
+      "editors": [
+        "Azam Khan"
+      ],
+      "link": "https://doi.org/10.1145/1878537.1878734",
+      "projects": [
+        "massive"
+      ]
+    },
+    {
+      "year": "2015",
+      "type": "Projects in books",
+      "title": "Building Dynamics: Exploring Architecture of Change",
+      "venue": "Routledge",
+      "projects": [
+        "responsive-polymers"
+      ]
+    },
+    {
+      "year": "2013",
+      "type": "Projects in books",
+      "title": "Metamatic Reloaded",
+      "venue": "Kehrer",
+      "projects": [
+        "mai-responsive-broadcast"
+      ]
+    },
+    {
+      "year": "2012",
+      "type": "Projects in books",
+      "title": "Systemic Architecture",
+      "venue": "Routledge",
+      "projects": [
+        "stemcloud-1"
+      ]
+    },
+    {
+      "year": "2010",
+      "type": "Projects in books",
+      "title": "Hyperlinks: Architecture and Design",
+      "venue": "Art Institute of Chicago / Yale University Press",
+      "projects": [
+        "robotic-folding"
+      ]
+    },
+    {
+      "year": "2010",
+      "type": "Projects in books",
+      "title": "Taiwan Strait Incubator",
+      "venue": "Arch+ 196/197",
+      "projects": [
+        "xiamen-energy-masterplan"
+      ]
+    }
+  ]
+}

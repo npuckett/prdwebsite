@@ -21,6 +21,10 @@
       "href": "/drawings"
     },
     {
+      "label": "Publications",
+      "href": "/publications"
+    },
+    {
       "label": "About",
       "href": "/about"
     }

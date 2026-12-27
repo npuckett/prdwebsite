@@ -11,6 +11,7 @@
  *   tools.json           featured slugs, tool types + the index of tools
  *   projects/<slug>.json one page each (section: "work" | "tools")
  *   drawings.json        flat list of items, each optionally tagged with a project slug
+ *   publications.json    papers, chapters and articles, each naming the projects it covers
  *   about.json           bio
  */
 'use strict';
@@ -29,6 +30,7 @@ const work = read('work.json');
 const tools = read('tools.json');
 const about = read('about.json');
 const drawings = read('drawings.json');
+const publications = read('publications.json');
 
 const projects = new Map(
   fs
@@ -396,6 +398,21 @@ ${work.projects.map((s) => card(projects.get(s), 0)).join('\n')}
   });
 }
 
+const newestFirst = (list) => [...list].sort((a, b) => parseInt(b.year, 10) - parseInt(a.year, 10));
+
+/** Publications that cover this project, linked to their entry on /publications. */
+function publicationsCredit(slug, depth) {
+  const about = newestFirst(publications.items.filter((p) => (p.projects || []).includes(slug)));
+  if (!about.length) return null;
+  return {
+    label: 'Publications',
+    entries: about.map((p) => [
+      `<a href="${esc(link('/publications', depth))}#${slugify(p.title)}"><em>${esc(p.title)}</em></a>`,
+      esc([p.venue.split(':')[0], p.year].join(', ')),
+    ]),
+  };
+}
+
 const toolsUsed = (slug) => tools.index.filter((t) => (t.usedIn || []).includes(slug));
 
 /** Index rows that name this project in `usedIn` become a Tools credit. */
@@ -463,6 +480,8 @@ function renderProject(p) {
   const depth = 1;
   const section = SECTIONS[p.section];
   const groups = [...p.credits];
+  const pc = publicationsCredit(p.slug, depth);
+  if (pc) groups.push(pc);
   const tc = toolsCredit(p.slug, depth);
   if (tc) groups.push(tc);
   const uc = usedInCredit(p.slug, depth);
@@ -620,6 +639,60 @@ ${groups.flatMap((g) => g.items.map((it) => tile(it, depth, g))).join('\n')}
   });
 }
 
+function publicationRow(p, depth) {
+  const title = p.link
+    ? `<a href="${esc(p.link)}" target="_blank" rel="noopener noreferrer">${esc(p.title)} <span class="mark" aria-hidden="true">↗</span></a>`
+    : esc(p.title);
+  const venue = [
+    `<em>${esc(p.venue)}</em>`,
+    p.editors && `ed. ${esc(p.editors.join(', '))}`,
+    p.pages && `<span class="nowrap">${/–/.test(p.pages) ? 'pp.' : 'p.'} ${esc(p.pages)}</span>`,
+  ].filter(Boolean);
+  const about = (p.projects || []).map(
+    (s) => `<li><a href="${esc(link('/' + s, depth))}">${esc(projects.get(s).title)}</a></li>`
+  );
+  return `        <li id="${slugify(p.title)}" class="pub" data-group="${slugify(p.type)}">
+          <p class="meta">${esc(p.year)}</p>
+          <div class="pub-text">
+            <h2>${title}</h2>
+${p.authors ? `            <p>${esc(p.authors.join(', '))}</p>\n` : ''}            <p class="pub-venue">${venue.join(', ')}</p>
+          </div>
+${about.length ? `          <ul class="pub-projects meta" aria-label="Projects">${about.join('')}</ul>\n` : ''}        </li>`;
+}
+
+function renderPublications() {
+  const depth = 1;
+  for (const p of publications.items) {
+    if (!publications.types.includes(p.type)) throw new Error(`publications: "${p.title}" has type "${p.type}", not in types`);
+    for (const s of p.projects || []) {
+      if (!projects.has(s)) throw new Error(`publications: "${p.title}" names unknown project "${s}"`);
+    }
+  }
+  const newest = newestFirst(publications.items);
+  return page({
+    title: publications.title,
+    description: publications.lede,
+    bodyClass: 'page-publications',
+    depth,
+    current: '/publications',
+    main: () => `    <div class="split">
+      <h1 class="sr-only">Publications</h1>
+${filterList(
+  'Filter by type',
+  newest.length,
+  publications.types.map((type) => ({
+    id: slugify(type),
+    label: type,
+    count: newest.filter((p) => p.type === type).length,
+  }))
+)}
+      <ol class="sheet sheet--pubs">
+${newest.map((p) => publicationRow(p, depth)).join('\n')}
+      </ol>
+    </div>`,
+  });
+}
+
 function renderAbout() {
   const depth = 1;
   return page({
@@ -675,6 +748,7 @@ function main() {
   for (const p of projects.values()) write(`${p.slug}/index.html`, renderProject(p));
   write('tools/index.html', renderTools());
   write('drawings/index.html', renderDrawings());
+  write('publications/index.html', renderPublications());
   write('about/index.html', renderAbout());
 
   // GitHub Pages serves this for unknown paths, at any depth, so its relative
