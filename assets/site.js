@@ -7,7 +7,7 @@
   // Only play the looping thumbnails that are on screen, and not at all
   // for visitors who ask for reduced motion.
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var thumbs = document.querySelectorAll('.card video, .tile .zoom video');
+  var thumbs = document.querySelectorAll('.card video, .zoom video');
   if (still) {
     thumbs.forEach(function (v) {
       v.removeAttribute('autoplay');

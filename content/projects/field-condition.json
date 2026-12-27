@@ -61,6 +61,7 @@
         "src": "assets/img/jIF3TlVyHHbfwNB7TFuVof-1200x600.webp",
         "w": "1200",
         "h": "600",
+        "caption": "Cutting head at work on the lawn",
         "alt": "Orange grass trimmer mounted on a wheeled metal frame, cutting a lawn"
       }
     ],
@@ -90,6 +91,7 @@
         "zoom": "assets/img/fb5m0FcdWBIcZaaf7tCB0U-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "The mower, with its control laptop on top",
         "alt": "Wheeled metal frame carrying a laptop on top and an orange grass trimmer below"
       },
       {
@@ -99,6 +101,7 @@
         "zoom": "assets/img/32lIyshol6SdJN6wxGeIPw-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "Digital pattern for a strip of grass",
         "alt": "Computer rendering of a strip of grass cut into long flowing ridges"
       }
     ],
@@ -146,6 +149,7 @@
         "zoom": "assets/img/3YI45FvcMfLb5UvJsNTdb1-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "The mower is pushed by hand while the motors shape the cut",
         "alt": "Person standing behind the wheeled mower frame on a lawn, with a laptop mounted on top"
       },
       {
@@ -156,6 +160,7 @@
         "zoom": "assets/img/aOtzrtwa3NjfFQlHc3yTrH-2316x1351.webp",
         "w": "960",
         "h": "560",
+        "caption": "Motors and range of movement of the cutting head",
         "alt": "Line drawing of the mower, with labelled motors, a vertical slide and a cutting head above red concentric rings"
       }
     ],
@@ -168,6 +173,7 @@
         "zoom": "assets/img/field-condition-exhibit-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "On show with test films and trays of growing grass",
         "alt": "Gallery corner with four small screens above three lit shelves of grass, and the mower in front"
       },
       {
@@ -178,6 +184,7 @@
         "zoom": "assets/img/field-condition-mower-2160x2880.webp",
         "w": "720",
         "h": "960",
+        "caption": "The mower in the gallery",
         "alt": "The mower standing in the gallery: a tall frame of perforated metal on four wheels, with an orange trimmer below"
       }
     ]
@@ -203,6 +210,16 @@
       "h": "526",
       "caption": "Building the prototype",
       "alt": "Person in a face shield cutting metal on the mower frame, with sparks spraying across the bench"
+    },
+    {
+      "type": "image",
+      "aspect": "720/960",
+      "src": "assets/img/field-condition-dev-lawn-720x960.webp",
+      "zoom": "assets/img/field-condition-dev-lawn-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Ready for a cutting test",
+      "alt": "Wheeled metal frame with a laptop on top, standing on long grass beside a brick building"
     },
     {
       "type": "image",

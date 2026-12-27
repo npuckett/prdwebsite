@@ -51,6 +51,7 @@
         "zoom": "assets/img/bQdU4LCh0dygkQNESKgshg-2880x2160.webp",
         "w": "1920",
         "h": "1440",
+        "caption": "Visitors with the installation",
         "alt": "Visitors standing among large clusters of clear tubes, glowing white and pink in a dark room"
       }
     ],
@@ -63,6 +64,7 @@
         "zoom": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-1632x1224.webp",
         "w": "960",
         "h": "720",
+        "caption": "Algae growing in one of the units",
         "alt": "Clear container half filled with bright green algae"
       },
       {
@@ -73,6 +75,7 @@
         "zoom": "assets/img/2Aozf3wL0J1eUF0GvfngLt-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "Units that receive less CO2 glow brighter to attract visitors",
         "alt": "Close view of clear plastic tubes and vessels lit by small red lights"
       }
     ]

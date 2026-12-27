@@ -57,10 +57,43 @@
         "zoom": "assets/img/baEKBtdehcmcmRqCc0oj5w-1200x700.webp",
         "w": "1200",
         "h": "700",
+        "caption": "Three robot arms built into the model, tending the bacteria. Photo by Albert Chao",
         "alt": "Glowing white mesh model with three twisting towers, two people looking on from behind and a green pattern projected at the side"
       }
     ],
     [
+      {
+        "type": "image",
+        "aspect": "960/540",
+        "src": "assets/img/cybergarden-three-960x540.webp",
+        "zoom": "assets/img/cybergarden-three-1920x1080.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "The three models from above, with bacteria growing in the mesh",
+        "alt": "Three white landscape models seen from above, each with a robot arm wrapped in white mesh dotted with red"
+      },
+      {
+        "type": "image",
+        "aspect": "960/540",
+        "src": "assets/img/cybergarden-mesh-960x540.webp",
+        "zoom": "assets/img/cybergarden-mesh-1920x1080.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "Bacteria colonies held in the mesh around a robot arm",
+        "alt": "Bright red patches caught in a white net around a black robot arm"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "720/960",
+        "src": "assets/img/cybergarden-arm-720x960.webp",
+        "zoom": "assets/img/cybergarden-arm-960x1280.webp",
+        "w": "720",
+        "h": "960",
+        "caption": "Robot arm inside its flexible skin",
+        "alt": "Tall white net form bending over at the top, in front of an arched window"
+      },
       {
         "type": "image",
         "aspect": "1824/1368",
@@ -69,18 +102,11 @@
         "zoom": "assets/img/cybergarden-model-1824x1368.webp",
         "w": "960",
         "h": "720",
+        "caption": "The model in the workshop at Smart Geometry 2011",
         "alt": "White branching model rising from a table in a workshop, with two people looking up at it from the right"
       }
     ],
     [
-      {
-        "type": "vimeo",
-        "aspect": "960/538",
-        "id": "24623951",
-        "title": "CyberGarden robot development",
-        "poster": "assets/img/cybergarden-robodev-1280x720.webp",
-        "caption": "Building and testing the robotic model"
-      },
       {
         "type": "image",
         "aspect": "12/7",
@@ -88,25 +114,18 @@
         "zoom": "assets/img/0wWj1BGtXLwboMMgqTEVYa-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "Red figures show the scale of the space inside",
         "alt": "Close view of the clear layered model, with tiny red figures and red pieces caught in a net"
-      }
-    ],
-    [
-      {
-        "type": "vimeo",
-        "aspect": "640/480",
-        "id": "20645108",
-        "title": "CyberGarden robot, Maya control",
-        "poster": "assets/img/cybergarden-maya-control-1280x960.webp",
-        "caption": "Robot arm controlled in real time from Maya"
       },
       {
-        "type": "vimeo",
-        "aspect": "640/472",
-        "id": "20568279",
-        "title": "CyberGarden robot arm, calibration test",
-        "poster": "assets/img/cybergarden-calibration-1280x938.webp",
-        "caption": "First calibration test of the garden arm"
+        "type": "image",
+        "aspect": "960/540",
+        "src": "assets/img/cybergarden-inside-960x540.webp",
+        "zoom": "assets/img/cybergarden-inside-1920x1080.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "Inside the model",
+        "alt": "Low view through clear ribs and white branching tubes, with tiny red figures below"
       }
     ],
     [
@@ -117,6 +136,7 @@
         "zoom": "assets/img/kRtbKnK1PHmed0v6I67uQf-1200x700.webp",
         "w": "1200",
         "h": "700",
+        "caption": "Growth of the bacteria over time",
         "alt": "Six petri dishes of red gel in two rows, with a pale growth spreading further in each"
       },
       {
@@ -127,11 +147,68 @@
         "zoom": "assets/img/cybergarden-petri-1824x1368.webp",
         "w": "960",
         "h": "720",
+        "caption": "Bacteria were grown to a usable size before moving to the model",
         "alt": "Close view of a petri dish of red gel with ridged grey-green growths"
       }
     ]
   ],
   "dev": [
+    {
+      "type": "vimeo",
+      "aspect": "960/538",
+      "id": "24623951",
+      "title": "CyberGarden robot development",
+      "poster": "assets/img/cybergarden-robodev-1280x720.webp",
+      "caption": "Building and testing the robotic model"
+    },
+    {
+      "type": "vimeo",
+      "aspect": "640/480",
+      "id": "20645108",
+      "title": "CyberGarden robot, Maya control",
+      "poster": "assets/img/cybergarden-maya-control-1280x960.webp",
+      "caption": "Robot arm controlled in real time from Maya"
+    },
+    {
+      "type": "vimeo",
+      "aspect": "640/472",
+      "id": "20568279",
+      "title": "CyberGarden robot arm, calibration test",
+      "poster": "assets/img/cybergarden-calibration-1280x938.webp",
+      "caption": "First calibration test of the garden arm"
+    },
+    {
+      "type": "video",
+      "aspect": "408/304",
+      "src": "assets/video/kwBSaFGxODmfADsDzNINDY.mp4",
+      "poster": "assets/img/49unOU178dCg86ZbJKHx4N-1099x819.webp",
+      "caption": "Planning a path. Any curve can be drawn, and the robot attempts to follow it.",
+      "alt": "Computer model of a jointed robot arm above a looping path"
+    },
+    {
+      "type": "vimeo",
+      "aspect": "1280/711",
+      "id": "20469413",
+      "title": "CyberGarden robot, skin study 1",
+      "poster": "assets/img/cybergarden-skin-v1-1280x712.webp",
+      "caption": "Skin study 1"
+    },
+    {
+      "type": "vimeo",
+      "aspect": "1280/711",
+      "id": "20469494",
+      "title": "CyberGarden robot, skin study 2",
+      "poster": "assets/img/cybergarden-skin-v2-1280x712.webp",
+      "caption": "Skin study 2"
+    },
+    {
+      "type": "vimeo",
+      "aspect": "1280/772",
+      "id": "20469518",
+      "title": "CyberGarden robot, skin study 3",
+      "poster": "assets/img/cybergarden-skin-v3-1280x768.webp",
+      "caption": "Skin study 3"
+    },
     {
       "type": "image",
       "aspect": "960/720",
@@ -151,6 +228,26 @@
       "h": "720",
       "caption": "Robot parts packed for travel",
       "alt": "Open suitcase packed with labelled servo motors, metal wheels, coiled wire and power supplies"
+    },
+    {
+      "type": "image",
+      "aspect": "960/540",
+      "src": "assets/img/cybergarden-dev-bench-960x540.webp",
+      "zoom": "assets/img/cybergarden-dev-bench-1920x1080.webp",
+      "w": "960",
+      "h": "540",
+      "caption": "Building the arms at Smart Geometry 2011",
+      "alt": "Three people at a table covered in robot parts, tools and laptops, one adjusting a jointed arm"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/cybergarden-dev-transfer-960x720.webp",
+      "zoom": "assets/img/cybergarden-dev-transfer-1824x1368.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Preparing the bacteria",
+      "alt": "Gloved hands working over stacks of red petri dishes on a table"
     }
   ]
 }

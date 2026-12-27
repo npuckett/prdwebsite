@@ -1,0 +1,115 @@
+{
+  "slug": "massive",
+  "section": "tools",
+  "title": "Massive Agent Studies",
+  "subtitle": null,
+  "year": "2008–10",
+  "with": null,
+  "thumb": {
+    "type": "video",
+    "src": "assets/video/massive-facade.mp4"
+  },
+  "credits": [
+    {
+      "label": "Partner",
+      "entries": [
+        [
+          "Massive Software Inc."
+        ]
+      ]
+    },
+    {
+      "label": "Teaching",
+      "entries": [
+        [
+          "<em>Mind + Matter</em>",
+          "Architectural Association, 2008"
+        ]
+      ]
+    },
+    {
+      "label": "Publications",
+      "entries": [
+        [
+          "<a href=\"https://dl.acm.org/doi/abs/10.1145/1878537.1878734\"><em>Explorations of agent-based simulation for architectural design</em></a>",
+          "SpringSim 2010"
+        ]
+      ]
+    }
+  ],
+  "body": [
+    "A series of studies started in 2008, in partnership with Massive Software Inc., that uses their character software to create adaptive architectural structures. The software was made to animate large crowds of characters for film.",
+    "Here, each component of a building is treated as a character. It has its own senses and a set of fuzzy logic rules that decide how it moves, and those rules can be tuned while the simulation runs. The components of a facade can open and close with the sun, or a group of parts can start from one point and arrange themselves into a structure.",
+    "The software was also used for teaching, and the student work below comes from the Mind + Matter course at the Architectural Association in 2008."
+  ],
+  "media": [
+    [
+      {
+        "type": "video",
+        "aspect": "772/618",
+        "src": "assets/video/massive-facade.mp4",
+        "poster": "assets/img/massive-facade-772x618.webp",
+        "caption": "Facade study. Each component opens and closes in response to the angle of the sun.",
+        "alt": "Curved surface made of many small repeated units, on black"
+      },
+      {
+        "type": "image",
+        "aspect": "797/478",
+        "src": "assets/img/36htTlXZYc1eKI2SYQlLdi-797x478.webp",
+        "zoom": "assets/img/36htTlXZYc1eKI2SYQlLdi-797x478.webp",
+        "w": "797",
+        "h": "478",
+        "caption": "Weaving tests using simple agents",
+        "alt": "Patterns of crossing lines traced by moving agents"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "454/360",
+        "src": "assets/video/lSzxMk20pQAcDSs4ri5jE2.mp4",
+        "poster": "assets/img/lfzPnZyRwQrejhy8ywosRz-826x655.webp",
+        "caption": "Weaving in motion. Each block finds its own place among its neighbours.",
+        "alt": "Animation of small white blocks in a long diagonal line on black"
+      },
+      {
+        "type": "vimeo",
+        "aspect": "1280/960",
+        "id": "40718528",
+        "title": "Self Assembling Tower",
+        "poster": "assets/img/massive-tower-1216x912.webp",
+        "caption": "Self Assembling Tower. By Anica Taneja, Diego Rossel, Jose Sanchez, and Knut Brunier"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "1280/853",
+        "id": "40716610",
+        "title": "Magnetic Octopus",
+        "poster": "assets/img/massive-octopus-1219x804.webp",
+        "caption": "Magnetic Octopus. By Anica Taneja, Diego Rossel, Jose Sanchez, and Knut Brunier"
+      },
+      {
+        "type": "vimeo",
+        "aspect": "1280/755",
+        "id": "40715929",
+        "title": "Self Constructing Mesh",
+        "poster": "assets/img/massive-mesh-1219x714.webp",
+        "caption": "Self Constructing Mesh. By Shen Fei Lam"
+      }
+    ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/399",
+      "src": "assets/img/massive-dev-fuzzy-960x399.webp",
+      "zoom": "assets/img/massive-dev-fuzzy-1920x797.webp",
+      "w": "960",
+      "h": "399",
+      "caption": "A fuzzy logic curve, which turns what an agent senses into a degree of true or false",
+      "alt": "Graph of a red S-shaped curve, with an input of minus 20 giving a fuzzy value of 0.65"
+    }
+  ]
+}

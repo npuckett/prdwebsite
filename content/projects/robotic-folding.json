@@ -65,6 +65,7 @@
         "zoom": "assets/img/hTCC18tSIKmbud2ioVnbtf-1200x700.webp",
         "w": "1200",
         "h": "700",
+        "caption": "Prototype for the RoboFold production system, built at 1:5 scale",
         "alt": "Two small robot arms on a black base holding folded sheet forms, under a spotlight"
       }
     ],
@@ -74,6 +75,7 @@
         "aspect": "640/480",
         "src": "assets/video/0QcuRjeRiJ2eTt8yAamZiv.mp4",
         "poster": "assets/img/04A2pTGcwJXeNnT3GeWfLM-1920x1440.webp",
+        "caption": "Folding sequence for Joris Laarman’s Asimov chair",
         "alt": "Small robot arms around a flat white shape on a black table in a workshop"
       },
       {
@@ -81,6 +83,7 @@
         "aspect": "1920/1080",
         "src": "assets/video/lT2jUlOyI2Lfnn4oK5rZsw.mp4",
         "poster": "assets/img/7lrJz6f38EBgtv3dkymop6-976x549.webp",
+        "caption": "Animation used to control the folding of the chair",
         "alt": "Line animation of several jointed arms around a dark rounded shape, with numbered points"
       }
     ]

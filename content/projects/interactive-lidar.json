@@ -30,6 +30,7 @@
         "aspect": "2560/1440",
         "src": "assets/video/9ZVzAcPaHA6bFPY6FdhvEN.mp4",
         "poster": "assets/img/gUFdcPqH3o6dNU8IdsrT5a-960x540.webp",
+        "caption": "From raw scan to trackable people in three steps",
         "alt": "Three steps shown as diagrams: generate point cloud, remove background points, group points into trackable blobs"
       },
       {
@@ -37,6 +38,7 @@
         "aspect": "1920/1080",
         "src": "assets/video/jq3YkGEkn5igqBDOmuJvf7.mp4",
         "poster": "assets/img/lONJsJPFs4vb69oMylRLgQ-960x540.webp",
+        "caption": "Points detected around the edges of a room",
         "alt": "Outline of a room drawn in green, with red dots marking the points the scanner detected"
       }
     ],

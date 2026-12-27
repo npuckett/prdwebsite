@@ -280,7 +280,9 @@ main,
   gap: var(--gap);
 }
 
+/* Growing by shape gives every item in a row the same height. */
 .row figure {
+  flex: var(--r) 1 0;
   min-width: 0;
 }
 
@@ -481,13 +483,40 @@ figcaption {
 }
 
 .dev figure {
-  width: calc((100% - 2 * var(--col)) * var(--r) / 4.001);
+  /* Basis and growth both follow the shape, so a row fills the width at one height. */
+  flex: var(--r) 1 calc((100% - 2 * var(--col)) * var(--r) / 5);
+}
+.dev::after {
+  /* Keeps the last row from growing larger than the others. */
+  content: '';
+  flex: 100 1 0;
 }
 
-.dev img {
+.dev img,
+.dev video,
+.dev iframe,
+.dev .video {
+  display: block;
   width: 100%;
   height: auto;
+  border: 0;
   background: var(--tile);
+}
+
+.dev .video img {
+  height: 100%;
+}
+
+.dev .play {
+  left: 10px;
+  bottom: 10px;
+  width: 36px;
+  height: 36px;
+}
+
+.dev .play::after {
+  border-left-width: 9px;
+  border-block-width: 6px;
 }
 
 /* --------------------------------------------------------------- project */
@@ -738,6 +767,21 @@ figcaption {
 .tool-foot div:last-child a {
   margin-right: 8px;
   white-space: nowrap;
+}
+
+/* Under a project: the same cards, without the sheet's lines. */
+.tools-used {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.4vw, 36px) clamp(12px, 1.4vw, 22px);
+}
+
+.tools-used .tool {
+  padding: 0;
+}
+
+.tools-used .tool:target {
+  background: none;
 }
 
 /* ----------------------------------------------------------------- about */
@@ -1017,10 +1061,13 @@ figcaption {
     font-size: 19px;
   }
   .dev figure {
-    width: calc((100% - var(--col)) * var(--r) / 2.668);
+    flex-basis: calc((100% - var(--col)) * var(--r) / 2.7);
   }
   .tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tools-used {
+    grid-template-columns: minmax(0, 1fr);
   }
   .row {
     flex-direction: column;
@@ -1029,7 +1076,7 @@ figcaption {
     flex-flow: row wrap;
   }
   .row--many figure {
-    flex: 1 1 calc(50% - var(--gap)) !important;
+    flex: 1 1 calc(50% - var(--gap));
   }
   .pager-title {
     font-size: 18px;

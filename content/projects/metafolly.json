@@ -52,6 +52,7 @@
         "zoom": "assets/img/j6MunTTdrkyeVpxR2sPFhT-2000x1125.webp",
         "w": "1920",
         "h": "1080",
+        "caption": "The installation, and the software model of its parts",
         "alt": "Left, a hollow structure made of clear faceted panels standing on bundles of cable. Right, the same form as a model with panels coloured red, green, blue and orange"
       }
     ],
@@ -64,6 +65,7 @@
         "zoom": "assets/img/metafolly-side-2160x2880.webp",
         "w": "720",
         "h": "960",
+        "caption": "Cables run down the structure to its base",
         "alt": "The white structure from its closed side, with cables running down its folded panels to a black rubber base"
       },
       {
@@ -85,6 +87,7 @@
         "zoom": "assets/img/metafolly-cables-2160x2880.webp",
         "w": "720",
         "h": "960",
+        "caption": "Cables linking the buzzers across the panels",
         "alt": "Bundles of cable tied into branching lines across translucent patterned panels"
       }
     ],
@@ -94,7 +97,16 @@
         "aspect": "1280/720",
         "src": "assets/video/dfW5RmO8a17b6YqNGGAEFO.mp4",
         "poster": "assets/img/bz8GGdAYv2mfgjHb6cFdyD-1920x1080.webp",
+        "caption": "Close view of the folded panels",
         "alt": "Close view of translucent panels folded into star shapes, lit pale pink"
+      },
+      {
+        "type": "vimeo",
+        "aspect": "1280/960",
+        "id": "194766457",
+        "title": "METAfolly, ArchiLab 2013",
+        "poster": "assets/img/metafolly-archilab-1280x960.webp",
+        "caption": "METAfolly at ArchiLab 2013"
       }
     ],
     [
@@ -103,6 +115,7 @@
         "aspect": "850/540",
         "src": "assets/video/29wwhMRiKiXcFMeK7qs1ZD.mp4",
         "poster": "assets/img/gHz35ft6wpXdLBB95h9EDX-917x583.webp",
+        "caption": "Interactive simulation of how the delay spreads across the buzzers",
         "alt": "Wireframe model of the structure in coloured lines, with sliders for the tone and delay of two modules"
       },
       {
@@ -112,6 +125,7 @@
         "zoom": "assets/img/aGoE3uUrp9ld9N1BSmG4rL-1200x700.webp",
         "w": "1001",
         "h": "583",
+        "caption": "Order of the delay within each of the four groups",
         "alt": "Chart of four coloured groups of sensors, each stepping down in order of delay"
       }
     ]
@@ -136,6 +150,46 @@
       "h": "720",
       "caption": "Finished circuit boards",
       "alt": "Seven small green circuit boards laid out in two rows"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/metafolly-dev-buzzer-960x720.webp",
+      "zoom": "assets/img/metafolly-dev-buzzer-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "One of the buzzers",
+      "alt": "Small round black buzzer standing on thin wires, with other parts out of focus behind"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/metafolly-dev-controller-960x720.webp",
+      "zoom": "assets/img/metafolly-dev-controller-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Controller mounted at the base",
+      "alt": "Green circuit board with an Arduino, held in a clear frame in front of bundles of cable"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/metafolly-dev-cables-960x720.webp",
+      "zoom": "assets/img/metafolly-dev-cables-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Cables gathered into the controller",
+      "alt": "Dozens of pale cables fanning out from two upright bundles to a circuit board on a black base"
+    },
+    {
+      "type": "image",
+      "aspect": "720/960",
+      "src": "assets/img/metafolly-dev-sensor-720x960.webp",
+      "zoom": "assets/img/metafolly-dev-sensor-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Sensor at the foot of the structure",
+      "alt": "Small white ball-shaped sensor on a stand of twisted wire"
     }
   ]
 }

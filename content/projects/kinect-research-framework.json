@@ -39,7 +39,44 @@
         "aspect": "1280/720",
         "src": "assets/video/9SGJCivVWHgb2Xx3WQN7O7.mp4",
         "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp",
+        "caption": "Two tracked hands control a virtual cloth, made in Processing",
         "alt": "Seated person in an office, with a white grid drawn over the camera image above them"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "1280/720",
+        "id": "36110215",
+        "title": "Animation triggers in Unity",
+        "poster": "assets/img/krf-unity-triggers-1280x720.webp",
+        "caption": "Reaching into a Unity scene to trigger animations"
+      },
+      {
+        "type": "vimeo",
+        "aspect": "1280/720",
+        "id": "40083450",
+        "title": "Trackable display with Kinect, Unity and Android",
+        "poster": "assets/img/krf-trackable-display-1280x720.webp",
+        "caption": "An Android phone tracked by the Kinect, showing its own view into the scene"
+      }
+    ],
+    [
+      {
+        "type": "vimeo",
+        "aspect": "1280/720",
+        "id": "37552840",
+        "title": "GameSpace workshop, Simon Chu, Xu Ling Jang, Wanyne Schaap",
+        "poster": "assets/img/krf-gamespace-1-1280x720.webp",
+        "caption": "GameSpace workshop, Calgary. By Simon Chu, Xu Ling Jang, and Wanyne Schaap"
+      },
+      {
+        "type": "vimeo",
+        "aspect": "1280/720",
+        "id": "37553366",
+        "title": "GameSpace workshop, Jodi James, Matthew Parker",
+        "poster": "assets/img/krf-gamespace-2-1280x720.webp",
+        "caption": "GameSpace workshop, Calgary. By Jodi James and Matthew Parker"
       }
     ],
     [
@@ -62,5 +99,23 @@
         "caption": "The programs the system was planned to connect"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "vimeo",
+      "aspect": "1280/960",
+      "id": "31375471",
+      "title": "Kinect and Flash tutorial, part 1",
+      "poster": "assets/img/krf-flash-tutorial-1280x960.webp",
+      "caption": "Tutorial: linking the Kinect to Flash, part 1"
+    },
+    {
+      "type": "vimeo",
+      "aspect": "1280/960",
+      "id": "31375571",
+      "title": "Kinect and Flash tutorial, part 2",
+      "poster": "assets/img/krf-flash-tutorial-2-1280x960.webp",
+      "caption": "Tutorial: linking the Kinect to Flash, part 2"
+    }
   ]
 }

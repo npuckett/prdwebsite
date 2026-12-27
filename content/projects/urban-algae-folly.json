@@ -40,6 +40,7 @@
         "aspect": "1280/720",
         "src": "assets/video/cohd5dbIeaMbmpCxFuSLh5.mp4",
         "poster": "assets/img/urban-algae-folly-underneath-1280x720.webp",
+        "caption": "Algae flowing through the canopy",
         "alt": "View up through the triangular panels of a canopy, with lines of green algae and black tubes against the sky"
       }
     ],
@@ -52,6 +53,7 @@
         "zoom": "assets/img/urban-algae-folly-below-2160x2880.webp",
         "w": "720",
         "h": "960",
+        "caption": "The ETFE panels from below",
         "alt": "View up between white beams to clear panels striped with dark green algae, with tubes joining at the centre"
       },
       {
@@ -62,6 +64,7 @@
         "zoom": "assets/img/urban-algae-folly-daylight-2160x2880.webp",
         "w": "720",
         "h": "960",
+        "caption": "One panel in full sun",
         "alt": "White tapered column holding a clear triangular panel of green algae, in full sun against a deep blue sky"
       }
     ],
@@ -73,6 +76,7 @@
         "zoom": "assets/img/1gr8KieyIHtd4TqYEipNXX-1200x699.webp",
         "w": "961",
         "h": "559",
+        "caption": "The Folly in the evening",
         "alt": "White canopy of triangular panels on tapered legs, lit green at dusk, with visitors walking around it"
       },
       {
@@ -82,6 +86,7 @@
         "zoom": "assets/img/aumVAQ2gMEWb55DhMQLRSD-1200x700.webp",
         "w": "959",
         "h": "559",
+        "caption": "Sensor zones, in pink, and the equipment below ground",
         "alt": "Model of the canopy with green panels, pink wedges showing the sensor zones and equipment below the ground"
       },
       {
@@ -91,6 +96,7 @@
         "zoom": "assets/img/kwMaCksFp5RcYFYo4KI7yp-1200x700.webp",
         "w": "943",
         "h": "550",
+        "caption": "Wiring from the central control panel to the valves, sensors, and tanks",
         "alt": "Wiring diagram linking a central control panel to valves, sensors and three green algae tanks"
       }
     ]

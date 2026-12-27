@@ -78,7 +78,8 @@
     }
   ],
   "body": [
-    "This research investigated the potential of shape memory polymer as a responsive architectural material. Material can be programmed to respond to a specific temperature by altering its chemical makeup at the time of fabrication. The goal is to examine large-scale sensing and response that can function without the use of electricity."
+    "This research investigated the potential of shape memory polymer as a responsive architectural material. Material can be programmed to respond to a specific temperature by altering its chemical makeup at the time of fabrication. The goal is to examine large-scale sensing and response that can function without the use of electricity.",
+    "The material was made on a custom UV curing machine, developed for this research as <a href=\"../blackbox/\">Project BlackBox</a>."
   ],
   "media": [
     [
@@ -87,6 +88,7 @@
         "aspect": "1280/720",
         "src": "assets/video/1VK5shsqMtLbhmw6BEwP1N.mp4",
         "poster": "assets/img/polymer-pattern-response-1280x720.webp",
+        "caption": "Cut pattern responding to heat",
         "alt": "Pale blue sheet of polymer with rows of curved tabs, partly open"
       }
     ],
@@ -99,6 +101,7 @@
         "zoom": "assets/img/3bVy1XwS9sNdzYgBG4Y5s6-2880x2160.webp",
         "w": "823",
         "h": "617",
+        "caption": "Laser-cut tabs in a finished sheet",
         "alt": "Close view of cut tabs in a translucent polymer sheet, some bent open, with daylight behind"
       },
       {
@@ -144,9 +147,91 @@
         "poster": "assets/img/jy6tqwkejltbX9LImiMWTj-1088x612.webp",
         "caption": "Beyond Mechanics workshop, Smart Geometry 2012"
       }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "640/960",
+        "src": "assets/img/polymer-garment-skirt-640x960.webp",
+        "zoom": "assets/img/polymer-garment-skirt-1280x1920.webp",
+        "w": "640",
+        "h": "960",
+        "caption": "Skirt by Elizabeth Boone and Gustav Fagerstrom, blouse by Daria Kovaleva. Beyond Mechanics workshop, photo by Marissa Fabrizio",
+        "alt": "White sculptural blouse and spiked skirt on a dress form against black"
+      },
+      {
+        "type": "image",
+        "aspect": "562/960",
+        "src": "assets/img/polymer-garment-shirt-562x960.webp",
+        "zoom": "assets/img/polymer-garment-shirt-1124x1920.webp",
+        "w": "562",
+        "h": "960",
+        "caption": "Shirt by Daniel Davis and Marc Hopperman, collar by Daria Kovaleva. Beyond Mechanics workshop, photo by Marissa Fabrizio",
+        "alt": "Shirt made of white triangular tiles with a ruffled collar, on a mannequin against black"
+      },
+      {
+        "type": "image",
+        "aspect": "800/960",
+        "src": "assets/img/polymer-states-800x960.webp",
+        "zoom": "assets/img/polymer-states-1600x1920.webp",
+        "w": "800",
+        "h": "960",
+        "caption": "The cut sheet at first, and after its shape is trained",
+        "alt": "Two views of a blue sheet cut with rounded tabs, flat above and bent open below"
+      }
     ]
   ],
   "dev": [
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/polymer-dev-machine-960x720.webp",
+      "zoom": "assets/img/polymer-dev-machine-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Building the curing machine",
+      "alt": "View along a metal rail inside an open aluminum frame, with a bar of lights across it"
+    },
+    {
+      "type": "image",
+      "aspect": "960/640",
+      "src": "assets/img/polymer-dev-operating-960x640.webp",
+      "zoom": "assets/img/polymer-dev-operating-1920x1280.webp",
+      "w": "960",
+      "h": "640",
+      "caption": "Running Project BlackBox at Smart Geometry 2012. Photo by Simon Kim",
+      "alt": "Person standing beside a long black machine under a laboratory fume hood, talking to a group"
+    },
+    {
+      "type": "image",
+      "aspect": "640/960",
+      "src": "assets/img/polymer-dev-mixing-640x960.webp",
+      "zoom": "assets/img/polymer-dev-mixing-1280x1920.webp",
+      "w": "640",
+      "h": "960",
+      "caption": "Mixing the polymer. Photo by Simon Kim",
+      "alt": "Person in blue gloves at a laboratory bench with glass beakers and brown bottles"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/polymer-dev-hood-960x720.webp",
+      "zoom": "assets/img/polymer-dev-hood-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Preparing a sheet under the fume hood",
+      "alt": "Person seen from behind in glasses and gloves, working with a small mould under a fume hood"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/blackbox-dev-loading-960x720.webp",
+      "zoom": "assets/img/blackbox-dev-loading-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Loading the mould into the machine",
+      "alt": "Person in orange goggles and gloves sliding a sheet into a black machine"
+    },
     {
       "type": "image",
       "aspect": "960/720",
@@ -156,6 +241,26 @@
       "h": "720",
       "caption": "Making a sheet of polymer",
       "alt": "Gloved hand holding a brown bottle beside a glass mould held shut with metal clips"
+    },
+    {
+      "type": "image",
+      "aspect": "764/775",
+      "src": "assets/img/polymer-dev-failed-764x775.webp",
+      "zoom": "assets/img/polymer-dev-failed-764x775.webp",
+      "w": "764",
+      "h": "775",
+      "caption": "A failed sheet, curled on itself after curing. Photo by Mariana Ibañez",
+      "alt": "Two hands holding a curled strip of clear yellow plastic"
+    },
+    {
+      "type": "image",
+      "aspect": "960/540",
+      "src": "assets/img/polymer-dev-training-960x540.webp",
+      "zoom": "assets/img/polymer-dev-training-1920x1080.webp",
+      "w": "960",
+      "h": "540",
+      "caption": "Training the shape under a heat lamp. Photo by Chuojun Wing He",
+      "alt": "Hand holding a small sheet that glows red under a lamp"
     },
     {
       "type": "image",

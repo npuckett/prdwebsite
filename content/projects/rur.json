@@ -171,7 +171,7 @@
         "w": "1920",
         "h": "1280",
         "alt": "Group of performers seen from behind in black and white costumes and matching bobbed wigs, on a stage lit pink and blue",
-        "caption": "Photo by Dahlia Katz"
+        "caption": "Performers on stage in costume. Photo by Dahlia Katz"
       }
     ],
     [
@@ -184,7 +184,7 @@
         "w": "960",
         "h": "640",
         "alt": "Performers in black and white costumes with glowing collars and badges, their faces marked with fine lines",
-        "caption": "Photo by Dahlia Katz"
+        "caption": "Primus collars and badges, worn by the performers. Photo by Dahlia Katz"
       },
       {
         "type": "image",
@@ -195,7 +195,7 @@
         "w": "960",
         "h": "640",
         "alt": "Performer wearing a glowing collar, seated at a small red box among red flowers on a dark stage",
-        "caption": "Photo by Elana Emer"
+        "caption": "A lit collar on stage. Photo by Elana Emer"
       }
     ],
     [
@@ -204,6 +204,7 @@
         "aspect": "1920/1080",
         "src": "assets/video/1nlgFdisS2iepoT132TK4p.mp4",
         "poster": "assets/img/fU9I1i9muoueHfGdu4zpht-1920x1080.webp",
+        "caption": "Marius, played and worn by Helena to open Act 1",
         "alt": "Dark stage with the title Marius and a short text about the device"
       }
     ],
@@ -213,6 +214,7 @@
         "aspect": "1920/1080",
         "src": "assets/video/9HjSG34ko8Wesp5CfHDDiC.mp4",
         "poster": "assets/img/k18t0kFCQByeVDTgx2kbk8-1920x1080.webp",
+        "caption": "Primus, worn by all the performers in different forms",
         "alt": "Dark screen with the title Primus and a short text about the device"
       }
     ],
@@ -222,6 +224,7 @@
         "aspect": "1920/1080",
         "src": "assets/video/koMcOc6ru1gb161QuCAo0G.mp4",
         "poster": "assets/img/hQ2D1PXYjjVeXkxI1jOA8w-1920x1080.webp",
+        "caption": "Radius, worn by performers to play sound on stage",
         "alt": "Performer in a glowing collar and black and white costume, with the title Radius and a short text about the device"
       }
     ],
@@ -235,7 +238,7 @@
         "w": "1016",
         "h": "677",
         "alt": "Performer in a printed black T-shirt and a glowing belt, surrounded by performers in robot costumes",
-        "caption": "Photo by Elana Emer"
+        "caption": "A lit belt, among performers wearing collars. Photo by Elana Emer"
       },
       {
         "type": "image",
@@ -250,6 +253,36 @@
     ]
   ],
   "dev": [
+    {
+      "type": "image",
+      "aspect": "720/960",
+      "src": "assets/img/rur-dev-parts-720x960.webp",
+      "zoom": "assets/img/rur-dev-parts-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Parts for one node",
+      "alt": "Small circuit boards, a grid of lights, rows of pins and a bundle of coloured wires laid out on white"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/rur-dev-trays-960x720.webp",
+      "zoom": "assets/img/rur-dev-trays-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Boards sorted by type",
+      "alt": "Rows of wired circuit boards in clear trays with pink labels, from type A to type D"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/rur-dev-case-960x720.webp",
+      "zoom": "assets/img/rur-dev-case-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Fitting a board into its 3D-printed case",
+      "alt": "Hand holding a stack of small circuit boards partly inside a grey plastic case"
+    },
     {
       "type": "image",
       "aspect": "960/540",
@@ -269,6 +302,16 @@
       "h": "720",
       "caption": "Fitting a collar",
       "alt": "Hands holding a lit collar and a small lit display against a dressmaking form"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/rur-dev-lit-960x720.webp",
+      "zoom": "assets/img/rur-dev-lit-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Collar and node, lit and ready to wear",
+      "alt": "White collar with a row of blue lights beside a lit blue box strapped to black fabric"
     }
   ]
 }

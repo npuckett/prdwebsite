@@ -33,9 +33,32 @@
   ],
   "body": [
     "Project BlackBox brings together DIY and open source methodologies of software/hardware development with the field of material science. The goal of this work is to create the software and hardware tools that will allow designers to program and create responsive surfaces using smart materials. The initial phase of this work is focused on the programming and production of Shape-Memory Polymer, by creating a custom curing machine. The first step in this process involved two parallel strands of research into the methods of creating shape memory polymer. One strand was a hands-on, in depth look at how polymer is produced within a material science laboratory, and the second looked more generally at how polymer was created in a variety of scales and contexts. The latter revealed that production within this field occurs at 2 very distinct scales: the material science laboratory and the material factory. The material science lab is focused on developing new materials via small samples and the factories are focused on producing those materials at a very large scale. Typically the labs develop materials without any specific function in mind, and this distinct separation opens up the potential for a third scale in the overall scope: the material prototype. By creating a machine that can create material prototypes it allows designers to create material behaviours in the same way that they can create behaviours in software. This research represents a first step in this direction and creates interesting opportunities at the intersection of fabrication and programming.",
-    "The system created uses high intensity UV lights mounted to a linear actuator to cure larger sheets of material within a lab setting."
+    "The system created uses high intensity UV lights mounted to a linear actuator to cure larger sheets of material within a lab setting.",
+    "BlackBox was used to make the material for the <a href=\"../responsive-polymers/\">Responsive Polymer Facade</a>."
   ],
   "media": [
+    [
+      {
+        "type": "image",
+        "aspect": "960/579",
+        "src": "assets/img/blackbox-front-960x579.webp",
+        "zoom": "assets/img/blackbox-front-1920x1157.webp",
+        "w": "960",
+        "h": "579",
+        "caption": "The curing machine. Photo by Michael Haas",
+        "alt": "Long low black machine with a glass front, against a white background"
+      },
+      {
+        "type": "image",
+        "aspect": "960/540",
+        "src": "assets/img/blackbox-glow-960x540.webp",
+        "zoom": "assets/img/blackbox-glow-1920x1080.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "The UV lights crossing the sheet. Photo by Michael Haas",
+        "alt": "The black machine in the dark, with a bright blue-white light inside"
+      }
+    ],
     [
       {
         "type": "image",
@@ -44,6 +67,7 @@
         "zoom": "assets/img/1kI6c6r05Gvd35d65t8516-1200x701.webp",
         "w": "959",
         "h": "560",
+        "caption": "Back of the machine. Photo by Michael Haas",
         "alt": "End of a black metal machine with ventilation slots and a power cable, against a white background"
       },
       {
@@ -53,26 +77,181 @@
         "zoom": "assets/img/cYQJqLJdjD4g4O494eG8oL-720x420.webp",
         "w": "720",
         "h": "420",
+        "caption": "The machine in the lab, controlled from a laptop",
         "alt": "The black machine under a laboratory fume hood, with a laptop beside it showing a large number readout"
       }
     ],
     [
       {
         "type": "image",
-        "aspect": "943/550",
-        "src": "assets/img/68ua6hYIgGqeHoMOprbohM-943x550.webp",
-        "zoom": "assets/img/68ua6hYIgGqeHoMOprbohM-1200x700.webp",
-        "w": "943",
-        "h": "550",
-        "alt": "Circuit board with an Arduino, blue screw terminals and a relay"
+        "aspect": "720/960",
+        "src": "assets/img/blackbox-curing-720x960.webp",
+        "zoom": "assets/img/blackbox-curing-764x1019.webp",
+        "w": "720",
+        "h": "960",
+        "caption": "Curing a sheet at the 2012 Smart Geometry workshop. Photo by Mariana Ibañez",
+        "alt": "Sheet in a white frame glowing blue and violet above a row of ultraviolet lights"
       },
       {
         "type": "video",
         "aspect": "1280/720",
         "src": "assets/video/jZYtIWpPM1peFJPYDy5DUo.mp4",
         "poster": "assets/img/8FuQtMUKX09fCHC0CwA2gC-976x549.webp",
+        "caption": "First curing test",
         "alt": "Inside the machine, a clamped sheet above a strip of small lights"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "960/568",
+      "src": "assets/img/blackbox-dev-leds-960x568.webp",
+      "zoom": "assets/img/blackbox-dev-leds-1920x1137.webp",
+      "w": "960",
+      "h": "568",
+      "caption": "The UV lights before assembly",
+      "alt": "Rows of small star-shaped circuit boards, each with one light at its centre"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/blackbox-dev-wired-960x720.webp",
+      "zoom": "assets/img/blackbox-dev-wired-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "The UV lights wired into a bar",
+      "alt": "Close view along a strip of small star-shaped lights joined by red and black wire"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/blackbox-dev-gantry-960x720.webp",
+      "zoom": "assets/img/blackbox-dev-gantry-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "The light bar on its sliding rail",
+      "alt": "Bar of small lights mounted across a white rail inside an open aluminum frame"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/blackbox-dev-panel-960x720.webp",
+      "zoom": "assets/img/blackbox-dev-panel-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Fitting the control panel",
+      "alt": "Black panel with switches and dials, engraved BLK-BOX_v1.0, resting on an aluminum frame"
+    },
+    {
+      "type": "image",
+      "aspect": "943/550",
+      "src": "assets/img/68ua6hYIgGqeHoMOprbohM-943x550.webp",
+      "zoom": "assets/img/68ua6hYIgGqeHoMOprbohM-1200x700.webp",
+      "w": "943",
+      "h": "550",
+      "caption": "Control board for the machine",
+      "alt": "Circuit board with an Arduino, blue screw terminals and a relay"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/blackbox-dev-wiring-960x720.webp",
+      "zoom": "assets/img/blackbox-dev-wiring-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Wiring inside the machine",
+      "alt": "Tangle of red, yellow and black wires over breadboards and an Arduino on a glossy black base"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/blackbox-dev-assembled-960x720.webp",
+      "zoom": "assets/img/blackbox-dev-assembled-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "The first version, assembled",
+      "alt": "Large glossy black box on thin metal legs in a workshop"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/blackbox-dev-go-960x720.webp",
+      "zoom": "assets/img/blackbox-dev-go-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Cure time dial and start button",
+      "alt": "Black panel with a dial marked time and an orange button marked go"
+    },
+    {
+      "type": "image",
+      "aspect": "960/540",
+      "src": "assets/img/blackbox-dev-meter-960x540.webp",
+      "zoom": "assets/img/blackbox-dev-meter-1920x1080.webp",
+      "w": "960",
+      "h": "540",
+      "caption": "Measuring the strength of the lights",
+      "alt": "Handheld meter with its sensor resting on a strip of small lights"
+    },
+    {
+      "type": "image",
+      "aspect": "960/792",
+      "src": "assets/img/blackbox-dev-filling-960x792.webp",
+      "zoom": "assets/img/blackbox-dev-filling-1920x1584.webp",
+      "w": "960",
+      "h": "792",
+      "caption": "Filling the glass mould",
+      "alt": "Gloved hands holding a small framed glass mould over a blue bench cover"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/blackbox-dev-loading-960x720.webp",
+      "zoom": "assets/img/blackbox-dev-loading-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Loading the mould into the machine",
+      "alt": "Person in orange goggles and gloves sliding a sheet into a black machine"
+    },
+    {
+      "type": "image",
+      "aspect": "960/524",
+      "src": "assets/img/blackbox-dev-rig-960x524.webp",
+      "zoom": "assets/img/blackbox-dev-rig-1920x1048.webp",
+      "w": "960",
+      "h": "524",
+      "caption": "A sheet clipped in place above the moving lights",
+      "alt": "Glass sheet clipped in a metal frame above a strip of small lights on a rail"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/blackbox-dev-removing-960x720.webp",
+      "zoom": "assets/img/blackbox-dev-removing-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Lifting out the cured sheet",
+      "alt": "Gloved hand holding up a thin clear sheet"
+    },
+    {
+      "type": "image",
+      "aspect": "960/640",
+      "src": "assets/img/blackbox-dev-operating-960x640.webp",
+      "zoom": "assets/img/blackbox-dev-operating-1920x1280.webp",
+      "w": "960",
+      "h": "640",
+      "caption": "Demonstrating the machine at Smart Geometry 2012. Photo by Simon Kim",
+      "alt": "Person standing beside the long black machine under a laboratory fume hood"
+    },
+    {
+      "type": "image",
+      "aspect": "960/640",
+      "src": "assets/img/blackbox-dev-array-960x640.webp",
+      "zoom": "assets/img/blackbox-dev-array-1920x1280.webp",
+      "w": "960",
+      "h": "640",
+      "caption": "The light array under the glass. Photo by Simon Kim",
+      "alt": "Block of small round lights on a sliding frame, inside an open metal case"
+    }
   ]
 }

@@ -33,6 +33,7 @@
         "zoom": "assets/img/ePm5qyvQpExeTFZFjPvZPl-2880x2160.webp",
         "w": "480",
         "h": "360",
+        "caption": "3D-printed linear actuator, driven by a servo",
         "alt": "Linear actuator made from cream 3D-printed parts, wooden rails and a small servo motor"
       },
       {
@@ -43,6 +44,7 @@
         "zoom": "assets/img/j1zIs2N7EW5cuGUAJnOSs2-2880x2160.webp",
         "w": "480",
         "h": "360",
+        "caption": "Second version of the actuator",
         "alt": "A second version of the 3D-printed linear actuator, with its arm folded over the servo motor"
       },
       {
@@ -53,6 +55,7 @@
         "zoom": "assets/img/iXBWTnfIX3JbhX98GrM58I-2880x2160.webp",
         "w": "480",
         "h": "360",
+        "caption": "Printed frame with a larger servo",
         "alt": "Open box-shaped frame of cream 3D-printed parts, with a servo motor mounted at one end"
       },
       {
@@ -63,6 +66,7 @@
         "zoom": "assets/img/6BIVd8KpDEwdPDEGWf99dV-2880x2160.webp",
         "w": "480",
         "h": "360",
+        "caption": "Printed clamp",
         "alt": "Grey 3D-printed clamp-like mechanism on a slotted base"
       }
     ],
@@ -75,6 +79,7 @@
         "zoom": "assets/img/e9cTjtqXS49e30TNwKbsbK-1200x700.webp",
         "w": "611",
         "h": "356",
+        "caption": "Folded notes from the side",
         "alt": "Rows of folded yellow sticky notes on a white wall, seen from the side"
       },
       {
@@ -85,6 +90,7 @@
         "zoom": "assets/img/fYIbdMS9xRqdFzG7vsaAUf-1024x1024.webp",
         "w": "357",
         "h": "357",
+        "caption": "A grayscale gradient made from folded sticky notes",
         "alt": "Grid of yellow sticky notes folded to different angles, forming a gradient from flat to upright"
       }
     ],
@@ -94,6 +100,7 @@
         "aspect": "640/480",
         "src": "assets/video/iX9h0bZPwXGg3HGbZ5J28k.mp4",
         "poster": "assets/img/iPu6nlsR008diznuNI2q81-476x357.webp",
+        "caption": "The machine folding a sticky note",
         "alt": "Tabletop machine of 3D-printed arms and servo motors, holding a yellow sticky note"
       },
       {
@@ -104,6 +111,7 @@
         "zoom": "assets/img/i3s6cIu4EmhcysPNJt0GMk-1600x1200.webp",
         "w": "476",
         "h": "357",
+        "caption": "Computer model of the linear actuator",
         "alt": "Computer model of a linear actuator with a red motor block, green linked arm and wooden rail"
       }
     ],
@@ -116,6 +124,7 @@
         "zoom": "assets/img/ldUSAKNyxmKgnCyOXSRqgJ-3648x1260.webp",
         "w": "1920",
         "h": "663",
+        "caption": "Ten notes, each folded to a different angle",
         "alt": "Single row of ten yellow sticky notes, each folded to a different height"
       }
     ]

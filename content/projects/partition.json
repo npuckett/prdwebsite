@@ -32,6 +32,7 @@
         "zoom": "assets/img/a2br4tBKuW5cMoSGgeR6vj-1044x768.webp",
         "w": "1044",
         "h": "768",
+        "caption": "Rendering of the partition",
         "alt": "Rendering of a curved wall of folded metal units, with a figure standing beside it for scale"
       }
     ],
@@ -43,6 +44,7 @@
         "zoom": "assets/img/4pEyUu3enc1bsgwMBkdbG9-993x768.webp",
         "w": "936",
         "h": "723",
+        "caption": "The other side",
         "alt": "Rendering of the same wall from the other side, its scale-like units catching the light"
       },
       {
@@ -52,6 +54,7 @@
         "zoom": "assets/img/gQhOIOtVcKCe3wou8YMYA5-1200x700.webp",
         "w": "1004",
         "h": "585",
+        "caption": "One unit, shaped by ten radii",
         "alt": "Outline of a single unit with its ten radii labelled R1 to R10"
       },
       {
@@ -61,6 +64,7 @@
         "zoom": "assets/img/8bK4gDfUuHmcMUZemUCtG0-1094x700.webp",
         "w": "916",
         "h": "586",
+        "caption": "Cut pattern for ten units",
         "alt": "Flat cutting pattern of ten numbered units side by side, drawn in red and green lines"
       }
     ]

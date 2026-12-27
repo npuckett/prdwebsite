@@ -171,6 +171,10 @@ ${entries
 /** Nothing loads from Vimeo until the visitor presses play. */
 const vimeo = (id) => `https://player.vimeo.com/video/${id}?autoplay=1&dnt=1&title=0&byline=0&portrait=0`;
 
+/** A short clip that plays silently in place while on screen, and opens larger like a picture. */
+const loop = (item, depth, box = '') =>
+  zoomButton(`<video class="zoomable" src="${esc(asset(item.src, depth))}"${attr('poster', asset(item.poster, depth))}${box} aria-label="${esc(altText(item))}" muted loop playsinline preload="none"></video>`);
+
 let mediaSeen = 0;
 
 function figure(item, depth) {
@@ -186,6 +190,8 @@ function figure(item, depth) {
             <img src="${esc(asset(item.poster, depth))}" alt=""${loadAttrs} decoding="async" />
             <span class="play" aria-hidden="true"></span>
           </button>`;
+  } else if (item.type === 'loop') {
+    inner = loop(item, depth, box);
   } else if (item.type === 'video') {
     // Poster + play button; site.js swaps in the <video> on click so pages
     // with several films don't preload them all.
@@ -200,8 +206,8 @@ function figure(item, depth) {
     inner = item.zoom ? zoomButton(img) : img;
   }
 
-  // flex-grow = aspect ratio gives every item in a row the same height.
-  return `        <figure style="flex:${r.toFixed(4)} 1 0">
+  // --r is the shape; the row it sits in turns it into a width.
+  return `        <figure style="--r:${r.toFixed(4)}">
           ${inner}${caption}
         </figure>`;
 }
@@ -224,8 +230,7 @@ function tile(item, depth, group) {
   const caption = item.caption ? `\n          <figcaption>${item.caption}</figcaption>` : '';
   let inner;
   if (item.type === 'loop') {
-    // Plays silently in place while on screen; opens larger like a picture.
-    inner = zoomButton(`<video class="zoomable" src="${esc(asset(item.src, depth))}"${attr('poster', asset(item.poster, depth))} aria-label="${esc(altText(item))}" muted loop playsinline preload="none"></video>`);
+    inner = loop(item, depth);
   } else if (item.type === 'video') {
     const poster = asset(item.poster, depth);
     inner = `<button class="video" type="button" data-src="${esc(asset(item.src, depth))}" aria-label="${esc(playLabel(item))}">
@@ -267,22 +272,31 @@ ${items.map((it) => tile(it, depth)).join('\n')}
     </section>`;
 }
 
-/** Photos of the work being made: one even row, each at its own shape. */
+/** The work being made: pictures and films in even rows, each at its own shape. */
 function projectDev(p, depth) {
   if (!p.dev || !p.dev.length) return '';
-  const photo = (item) => {
-    const img = `<img class="zoomable" data-zoom="${esc(asset(item.zoom || item.src, depth))}" src="${esc(asset(item.src, depth))}" width="${esc(item.w)}" height="${esc(item.h)}" style="aspect-ratio:${esc(item.aspect)}" alt="${esc(altText(item))}" loading="lazy" decoding="async" />`;
-    return `        <figure style="--r:${ratio(item.aspect).toFixed(4)}">
-          ${zoomButton(img)}${item.caption ? `\n          <figcaption>${item.caption}</figcaption>` : ''}
-        </figure>`;
-  };
   return `    <section class="page-block" id="dev">
       <header>
         <h2>Dev</h2>
       </header>
       <div class="dev">
-${p.dev.map(photo).join('\n')}
+${p.dev.map((it) => figure(it, depth)).join('\n')}
       </div>
+    </section>`;
+}
+
+/** The tools behind a project, or the other tools a tool page belongs with. */
+function projectTools(p, depth) {
+  const used = toolsUsed(p.slug);
+  if (!used.length) return '';
+  return `    <section class="page-block" id="tools">
+      <header>
+        <h2>Tools</h2>
+        <a class="meta" href="${esc(link('/tools', depth))}">All tools →</a>
+      </header>
+      <ol class="tools-used">
+${used.map((t) => toolCell(t, depth, p.slug)).join('\n')}
+      </ol>
     </section>`;
 }
 
@@ -382,9 +396,11 @@ ${work.projects.map((s) => card(projects.get(s), 0)).join('\n')}
   });
 }
 
+const toolsUsed = (slug) => tools.index.filter((t) => (t.usedIn || []).includes(slug));
+
 /** Index rows that name this project in `usedIn` become a Tools credit. */
 function toolsCredit(slug, depth) {
-  const used = tools.index.filter((t) => (t.usedIn || []).includes(slug));
+  const used = toolsUsed(slug);
   if (!used.length) return null;
   return {
     label: 'Tools',
@@ -392,6 +408,16 @@ function toolsCredit(slug, depth) {
       `<a href="${esc(link('/tools', depth))}#${slugify(t.name)}">${esc(t.name)}</a>`,
       esc(t.stack),
     ]),
+  };
+}
+
+/** The other way round: a tool's page names the projects made with it. */
+function usedInCredit(slug, depth) {
+  const made = [...new Set(tools.index.filter((t) => t.page === slug).flatMap((t) => t.usedIn || []))];
+  if (!made.length) return null;
+  return {
+    label: 'Used in',
+    entries: made.map((s) => [`<a href="${esc(link('/' + s, depth))}">${esc(projects.get(s).title)}</a>`]),
   };
 }
 
@@ -439,6 +465,8 @@ function renderProject(p) {
   const groups = [...p.credits];
   const tc = toolsCredit(p.slug, depth);
   if (tc) groups.push(tc);
+  const uc = usedInCredit(p.slug, depth);
+  if (uc) groups.push(uc);
   const meta = p.year ? esc(p.year) : '';
 
   return page({
@@ -462,6 +490,7 @@ ${p.body.map((b) => `        <p>${b}</p>`).join('\n')}
 ${gallery(p.media.slice(1), depth)}
     </div>
 ${projectDev(p, depth)}
+${projectTools(p, depth)}
 ${projectDrawings(p, depth)}
 ${pager(p, depth)}`,
   });
@@ -483,7 +512,8 @@ function toolMedia(t, depth) {
   return `<div class="card-media${t.image.fit === 'contain' ? ' is-drawing' : ''}">${media}</div>`;
 }
 
-function toolCell(t, depth) {
+/** `within` is the project page showing it, which has no need to name itself. */
+function toolCell(t, depth, within) {
   const outside = ' target="_blank" rel="noopener noreferrer"';
   const pageHref = t.page && link('/' + t.page, depth);
   const href = pageHref || t.link || t.repo;
@@ -495,11 +525,12 @@ function toolCell(t, depth) {
   const media = toolMedia(t, depth);
   const film = t.image && t.image.vimeo;
   const used = (t.usedIn || [])
+    .filter((s) => s !== within)
     .map((s) => `<a href="${esc(link('/' + s, depth))}">${esc(projects.get(s).title)}</a>`)
     .join(', ');
   const lines = [
     [t.stack || (t.kind === 'hardware' ? 'Hardware' : ''), t.year].filter(Boolean).map(esc).join(', '),
-    used && `Used in ${used}`,
+    used && `${within ? 'Also used' : 'Used'} in ${used}`,
     ...(t.credits || []).map((c) => `${esc(c.role)}: ${esc(c.name)}`),
     t.image && t.image.credit && esc(t.image.credit),
     [
@@ -511,7 +542,7 @@ function toolCell(t, depth) {
       .join(' '),
   ].filter(Boolean);
 
-  return `        <li id="${slugify(t.name)}" class="card tool${t.key ? ' is-key' : ''}${media ? ' has-media' : ''}" data-group="${slugify(t.type)}">
+  return `        <li id="${slugify(t.name)}" class="card tool${t.key && !within ? ' is-key' : ''}${media ? ' has-media' : ''}" data-group="${slugify(t.type)}">
           ${media && !film ? go(media, ' class="tool-media" tabindex="-1" aria-hidden="true"') : media}
           <h3>${go(esc(t.name))}</h3>
           ${t.description ? `<p>${esc(t.description)}</p>` : ''}

@@ -68,6 +68,7 @@
         "zoom": "assets/img/dSAKw38Q0AdfAtIRj2edP6-1200x700.webp",
         "w": "1200",
         "h": "700",
+        "caption": "1:10,000 scale model of Xiamen, lit by a network of LEDs",
         "alt": "White relief model of a city and its hills, dotted with coloured lights"
       }
     ],
@@ -77,6 +78,7 @@
         "aspect": "640/480",
         "src": "assets/video/xiamen-film-restored.mp4",
         "poster": "assets/img/xiamen-film-restored-1280x960.webp",
+        "caption": "Animations show the energy programs planned across the city",
         "alt": "The white city model lit from below by hundreds of red, blue, green and yellow lights that change over time"
       },
       {
@@ -86,6 +88,7 @@
         "zoom": "assets/img/6RsrCEkRa25fhPBiYC1hTv-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "The model, with a screen for detailed information",
         "alt": "The model from a low angle, lit pink and blue, with a screen on a stand behind it"
       }
     ],
@@ -97,6 +100,7 @@
         "zoom": "assets/img/5ZeNQbqtYmNbLYoGVOF4QY-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "Light through the roads and buildings",
         "alt": "Close view of the model from above, with roads and buildings lit in pink, blue and yellow"
       },
       {
@@ -106,6 +110,7 @@
         "zoom": "assets/img/9hmbw55vwHBeOjG0nyY8cR-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "The model unlit",
         "alt": "The unlit white relief model, with hills, dense buildings and gaps where its sections meet"
       }
     ]

@@ -50,6 +50,7 @@
         "zoom": "assets/img/pulse2-visitor-2880x1921.webp",
         "w": "1440",
         "h": "961",
+        "caption": "A visitor at the screen, with the scanner’s view on the wall",
         "alt": "Person leaning over a low table-like screen in a gallery, with a white line plan projected on the wall behind"
       }
     ],
@@ -86,6 +87,7 @@
         "zoom": "assets/img/pulse2-surface-2880x1921.webp",
         "w": "960",
         "h": "640",
+        "caption": "The surface up close",
         "alt": "Close view across the screen: a pale blue form with dark specks and one bright orange patch"
       }
     ],
@@ -98,6 +100,7 @@
         "zoom": "assets/img/pulse2-response-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "The form responds to where each visitor stands",
         "alt": "Blue form spread across the screen with orange patches, below a wall projection marking one tracked position"
       },
       {
@@ -108,6 +111,7 @@
         "zoom": "assets/img/pulse2-closeup-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "The edge of the form up close",
         "alt": "Close view of the edge of the blue form, with dark specks and orange spreading from two dark shapes"
       }
     ],
@@ -120,6 +124,7 @@
         "zoom": "assets/img/pulse2-table-2880x1921.webp",
         "w": "1440",
         "h": "961",
+        "caption": "The screen from above",
         "alt": "The low screen seen from above, filled by a blue particle form with a small orange patch near the centre"
       }
     ],
@@ -129,6 +134,7 @@
         "aspect": "854/480",
         "src": "assets/video/42RSQjg1wOpflu6Ez4AYzq.mp4",
         "poster": "assets/img/4ZsrVwMSM1Se5pcMeMosBr-1028x578.webp",
+        "caption": "The form in motion",
         "alt": "Glowing round form of blue and orange particles on black"
       },
       {
@@ -139,6 +145,7 @@
         "zoom": "assets/img/pulse2-states-2550x2680.webp",
         "w": "960",
         "h": "1009",
+        "caption": "Nine states of the form",
         "alt": "Nine states of the round particle form on black, from almost all blue to almost all orange"
       }
     ]

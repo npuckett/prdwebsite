@@ -216,7 +216,8 @@
       "aspect": "960/720",
       "src": "assets/video/6rstRTu06eaflRCCdAQptm.mp4",
       "poster": "assets/img/i7sewfbWKeJd5tpUIxLmFk-960x720.webp",
-      "alt": "Simulation of small aircraft and cylinders, linked to two points by green and red scanning lines"
+      "caption": "Simulation of people and columns as the scanners see them",
+      "alt": "Plan of small figures and cylinders, linked to scanning points by green and red lines"
     },
     {
       "project": "stemcloud-1",
@@ -251,24 +252,6 @@
       "caption": "METAfolly software logic. Movement around the installation increased the delay between the individual buzzers. The system continuously tries to get all tones in sync."
     },
     {
-      "project": "partition",
-      "type": "video",
-      "aspect": "454/360",
-      "src": "assets/video/lSzxMk20pQAcDSs4ri5jE2.mp4",
-      "poster": "assets/img/lfzPnZyRwQrejhy8ywosRz-826x655.webp",
-      "alt": "Animation of small white blocks in a long diagonal line on black"
-    },
-    {
-      "project": "partition",
-      "type": "image",
-      "aspect": "797/478",
-      "src": "assets/img/36htTlXZYc1eKI2SYQlLdi-797x478.webp",
-      "zoom": "assets/img/36htTlXZYc1eKI2SYQlLdi-797x478.webp",
-      "w": "797",
-      "h": "478",
-      "caption": "Weaving tests using simple agents programmed in Massive 3D."
-    },
-    {
       "project": "mai-responsive-broadcast",
       "type": "image",
       "aspect": "292/179",
@@ -284,6 +267,7 @@
       "aspect": "1280/720",
       "src": "assets/video/9SGJCivVWHgb2Xx3WQN7O7.mp4",
       "poster": "assets/img/1ZKliZl2uK5eyym6YnkoJf-1000x563.webp",
+      "caption": "Two tracked hands control a virtual cloth, made in Processing",
       "alt": "Seated person in an office, with a white grid drawn over the camera image above them"
     },
     {
@@ -292,6 +276,7 @@
       "aspect": "1920/1080",
       "src": "assets/video/2F2IVjuGy9EdQgloZzeZBC.mp4",
       "poster": "assets/img/2NZ20Fu7EFMd2TDQa8DvBc-1920x1080.webp",
+      "caption": "How it works. As the scanner passes each antenna, it checks for people in that antenna’s zone, and moves only the antennae with no one present.",
       "alt": "Plan of the antenna field, with a scanning line lighting one row in orange and people standing around the edge"
     },
     {
@@ -321,6 +306,7 @@
       "aspect": "1920/1080",
       "src": "assets/video/f8hyavI1SBvcEwpafNsEAQ.mp4",
       "poster": "assets/img/1dgf2GRQbMidmJvFZHI8rt-1920x1080.webp",
+      "caption": "From raw scan to trackable people in three steps",
       "alt": "Three steps shown as diagrams: generate point cloud, remove background points, group points into trackable blobs"
     },
     {
@@ -400,6 +386,7 @@
       "aspect": "850/540",
       "src": "assets/video/9xJoJMm2QZxelGENNhGmX4.mp4",
       "poster": "assets/img/91ozCZwoLARfbkDWgGEH9h-1038x660.webp",
+      "caption": "Interactive simulation of how the delay spreads across the buzzers",
       "alt": "Wireframe model of the structure in coloured lines, with sliders for the tone and delay of two modules"
     },
     {
@@ -408,6 +395,7 @@
       "aspect": "892/898",
       "src": "assets/video/1Zo1tURpr6odApnEsiKQ7M.mp4",
       "poster": "assets/img/1YdoD7U19ZbcCd7aw20Ay0-818x824.webp",
+      "caption": "One sweep of the scanner, with the distance to each point below",
       "alt": "Lines spreading from a scanner to grey dots at the points it hits, with a bar chart of the distances below"
     },
     {
@@ -416,6 +404,7 @@
       "aspect": "480/360",
       "src": "assets/video/1dC5mgrkEDBcpAZ7ZHQ31B.mp4",
       "poster": "assets/img/9f4ZTisocpgdZhMptEodMa-1100x825.webp",
+      "caption": "Simulation of three robot arms folding a sheet",
       "alt": "Model of three orange robot arms holding a flat sheet"
     },
     {
@@ -445,6 +434,7 @@
       "aspect": "1280/720",
       "src": "assets/video/gBOGzDt4UZnfKzOOLLnKCJ.mp4",
       "poster": "assets/img/2fa0RMITH9GglLgg3Sz5Ww-1920x1080.webp",
+      "caption": "Dense scan of a room",
       "alt": "Dense scan of a room as grey lines spreading from a central scanner"
     },
     {
@@ -479,28 +469,13 @@
       "caption": "Camera and RFID network used to control MAI Responsive Broadcast."
     },
     {
-      "project": "cybergardening",
-      "type": "video",
-      "aspect": "408/304",
-      "src": "assets/video/kwBSaFGxODmfADsDzNINDY.mp4",
-      "poster": "assets/img/49unOU178dCg86ZbJKHx4N-1099x819.webp",
-      "alt": "Computer model of a jointed robot arm above a looping path"
-    },
-    {
       "project": "pulse2",
       "type": "video",
       "aspect": "720/720",
       "src": "assets/video/eVQLn8SFXcleDYh1d2E1sS.mp4",
       "poster": "assets/img/hTXI3P916X4eVeFquMMeMN-820x820.webp",
+      "caption": "The organism in motion, made of roughly 20,000 particles",
       "alt": "Glowing round form of blue and orange particles on black"
-    },
-    {
-      "project": "partition",
-      "type": "video",
-      "aspect": "676/540",
-      "src": "assets/video/dHNDuzzPtzCfEM0hATbBq4.mp4",
-      "poster": "assets/img/7EFLHnLSGsUcYGwE1b8XbC-928x742.webp",
-      "alt": "Curved surface made of many small repeated units, on black"
     },
     {
       "project": "interactive-lidar",
@@ -508,6 +483,7 @@
       "aspect": "960/720",
       "src": "assets/video/kHYX2ZJvgEwdxwchlbQl6Y.mp4",
       "poster": "assets/img/6KTNtyOmCIjcYPKh557oWW-989x742.webp",
+      "caption": "Estimating the scanner’s position from the outline of a room",
       "alt": "Room outline drawn from scanner data, beside an estimated position and a camera view of a small scanner and a hand"
     },
     {
@@ -527,6 +503,7 @@
       "aspect": "1366/644",
       "src": "assets/video/eHFyqEDlQxOcZAZzAbE2as.mp4",
       "poster": "assets/img/lHUg987Pm7DdgfBZGv3MEu-1151x543.webp",
+      "caption": "Simulation of algae filling the canopy, with its controls",
       "alt": "Simulation of three canopy sections filling with green algae, beside a panel of controls"
     }
   ]

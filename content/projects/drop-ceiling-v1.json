@@ -58,7 +58,8 @@
         "aspect": "16/9",
         "id": "1252142203",
         "title": "Drop Ceiling V1",
-        "poster": "assets/img/dc-street-night-1920x1080.webp"
+        "poster": "assets/img/dc-street-night-1920x1080.webp",
+        "caption": "Drop Ceiling V1"
       }
     ],
     [
@@ -70,6 +71,7 @@
         "zoom": "assets/img/dc-visitors-night-2400x1600.webp",
         "w": "960",
         "h": "640",
+        "caption": "Visitors at the window by night",
         "alt": "Five people silhouetted at night in front of bright light panels in a shop window"
       },
       {
@@ -80,6 +82,7 @@
         "zoom": "assets/img/dc-passerby-snow-2400x1600.webp",
         "w": "960",
         "h": "640",
+        "caption": "A passerby in the snow",
         "alt": "Silhouette of a person looking at a phone, walking past the glowing panels in falling snow"
       }
     ],
@@ -92,6 +95,7 @@
         "zoom": "assets/img/dc-sidewalk-day-2400x1600.webp",
         "w": "960",
         "h": "640",
+        "caption": "The sidewalk by day",
         "alt": "Pedestrians blurred by motion, passing the row of light panels in a window by day"
       },
       {
@@ -102,6 +106,7 @@
         "zoom": "assets/img/dc-panels-window-2400x1600.webp",
         "w": "960",
         "h": "640",
+        "caption": "The panels from the sidewalk",
         "alt": "Row of leaning light panels behind glass, with the street and passersby reflected"
       }
     ],

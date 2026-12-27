@@ -76,6 +76,7 @@
         "zoom": "assets/img/4nSPfwBOHLTbaVd97UqTlK-3648x2072.webp",
         "w": "1920",
         "h": "1090",
+        "caption": "The MAI prototype at the Luminato Festival",
         "alt": "Red tent-like pavilion with pointed roofs and the letters MAI, seen through trees in a park"
       }
     ],
@@ -87,6 +88,7 @@
         "zoom": "assets/img/0a2MSJK7OwMeCji4QiSdCT-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "The pavilion holds seven connected chambers",
         "alt": "The red MAI pavilion behind a round pool with a black metal fountain sculpture"
       },
       {
@@ -96,6 +98,7 @@
         "zoom": "assets/img/ckvfmuMpKtnfYXZKaLEMxt-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "Cameras, RFID readers, and the view from each chamber",
         "alt": "Two cutaway models of the red hexagonal chambers, one showing camera positions and the other RFID readers, above a strip of seven camera views"
       }
     ],
@@ -108,6 +111,7 @@
         "zoom": "assets/img/mai-chamber-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "Chamber where visitors sit face to face",
         "alt": "Chamber lined with white fabric, with two tall wooden chairs facing each other"
       },
       {
@@ -118,6 +122,7 @@
         "zoom": "assets/img/mai-park-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "Visitors outside the pavilion",
         "alt": "The red MAI pavilion on a lawn in sunshine, with three people standing in front"
       }
     ],
@@ -129,6 +134,7 @@
         "zoom": "assets/img/6pVGGsMsU12cq6O8WfZzuy-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "As a group moves, the readers switch the live camera",
         "alt": "Diagram of the seven hexagonal chambers with cameras and RFID readers wired together, and the Reception chamber marked as live"
       },
       {
@@ -138,11 +144,32 @@
         "zoom": "assets/img/g0KFgvbHwEDbyjzc7ytMkj-1200x700.webp",
         "w": "960",
         "h": "560",
+        "caption": "Left, the RFID readers. Right, one of the boots fitted with a tag",
         "alt": "Left, a row of small circuit boards with ribbon cables. Right, a grey felt boot with a white tag at the top"
       }
     ]
   ],
   "dev": [
+    {
+      "type": "image",
+      "aspect": "960/640",
+      "src": "assets/img/mai-dev-layout-960x640.webp",
+      "zoom": "assets/img/mai-dev-layout-1920x1280.webp",
+      "w": "960",
+      "h": "640",
+      "caption": "The RFID readers laid out in the lab, one for each chamber: Reception, Exercise, Water, Staring Contest, Tesla, Lumi and Writing",
+      "alt": "Left, a line of flat black antennas and reader boxes along a carpeted floor. Right, seven strips of tape with handwritten chamber names"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/mai-dev-reader-960x720.webp",
+      "zoom": "assets/img/mai-dev-reader-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Inside an RFID reader",
+      "alt": "Open black box on carpet holding small circuit boards joined by orange and yellow wires"
+    },
     {
       "type": "image",
       "aspect": "960/583",
@@ -162,6 +189,16 @@
       "h": "720",
       "caption": "Cameras and cabling on the bench",
       "alt": "Video switcher joined by thick black cables to a long row of small cameras on a bench"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/mai-dev-camera-960x720.webp",
+      "zoom": "assets/img/mai-dev-camera-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Camera fixed to the fabric wall of a chamber",
+      "alt": "Small camera in a clear housing, held out from a pink-lit fabric wall"
     }
   ]
 }

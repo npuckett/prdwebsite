@@ -46,10 +46,21 @@
         "zoom": "assets/img/100FAJ0KbQcfXljJhHGBPJ-2704x1440.webp",
         "w": "1920",
         "h": "1022",
+        "caption": "Visitors around the field on opening night",
         "alt": "Crowd of visitors standing around a field of small black devices with thin upright antennae"
       }
     ],
     [
+      {
+        "type": "image",
+        "aspect": "960/720",
+        "src": "assets/img/pulse-v1-front-960x720.webp",
+        "zoom": "assets/img/pulse-v1-front-1920x1440.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "The field of antennae, with the scanner on the wall behind",
+        "alt": "Half circle of black antenna units on a concrete floor, wired to a black box against a yellow and white wall"
+      },
       {
         "type": "image",
         "aspect": "823/617",
@@ -58,36 +69,82 @@
         "zoom": "assets/img/0VQ5tCNg7DLg5ezy6TGlr2-2880x2160.webp",
         "w": "823",
         "h": "617",
+        "caption": "The installation in the exhibition hall",
         "alt": "Fan-shaped field of black antenna units on a concrete floor, in front of a yellow and white wall with a scanner mounted on it"
+      }
+    ],
+    [
+      {
+        "type": "loop",
+        "aspect": "1280/720",
+        "src": "assets/video/pulse-v1-wave.mp4",
+        "poster": "assets/img/pulse-v1-wave-1280x720.webp",
+        "caption": "Each line of antennae moves as the scanner passes over it",
+        "alt": "Row of thin black antennae swaying in turn against a yellow and white wall"
       },
       {
-        "type": "image",
-        "aspect": "1097/617",
-        "src": "assets/img/6XNy74QQb98ccenxeAmZsw-1097x617.webp",
-        "srcset": "assets/img/6XNy74QQb98ccenxeAmZsw-1097x617.webp 1x, assets/img/6XNy74QQb98ccenxeAmZsw-1644x925.webp 1.5x",
-        "zoom": "assets/img/6XNy74QQb98ccenxeAmZsw-2048x1152.webp",
-        "w": "1097",
-        "h": "617",
-        "alt": "Computer model of the antenna field from above, with the tip of each antenna marked by a purple dot"
+        "type": "loop",
+        "aspect": "1280/720",
+        "src": "assets/video/pulse-v1-whip.mp4",
+        "poster": "assets/img/pulse-v1-whip-1280x720.webp",
+        "caption": "The bent tips swing with every pulse",
+        "alt": "Close view of black antennae with bent yellow and black tips, swinging against a yellow wall"
       }
     ],
     [
       {
         "type": "image",
-        "aspect": "2880/2160",
-        "src": "assets/img/pulse-v1-visitor-960x720.webp",
-        "srcset": "assets/img/pulse-v1-visitor-960x720.webp 1x, assets/img/pulse-v1-visitor-1920x1440.webp 2x",
-        "zoom": "assets/img/pulse-v1-visitor-2880x2160.webp",
+        "aspect": "960/571",
+        "src": "assets/img/pulse-v1-close-960x571.webp",
+        "zoom": "assets/img/pulse-v1-close-1920x1143.webp",
         "w": "960",
-        "h": "720",
-        "alt": "Visitor seen from behind, looking across the fan of antennae on a concrete floor"
+        "h": "571",
+        "caption": "Each antenna turns on its own motor",
+        "alt": "Close view across rows of black antenna units, with thin yellow-tipped wires and a scanner on the yellow wall"
       },
       {
-        "type": "video",
-        "aspect": "1366/642",
-        "src": "assets/video/lCUomv6aFoGdY66zKKuYJz.mp4",
-        "poster": "assets/img/gNkzNPfy6kkfxZeUMPNplW-1919x902.webp",
-        "alt": "Row of thin wire antennae in black mounts, with the scanner on the yellow wall behind"
+        "type": "loop",
+        "aspect": "1280/720",
+        "src": "assets/video/pulse-v1-scan.mp4",
+        "poster": "assets/img/pulse-v1-scan-1280x720.webp",
+        "caption": "The scanner on the wall reads the room without stopping",
+        "alt": "Dense rows of antennae moving below a scanner fixed to a yellow wall"
+      }
+    ],
+    [
+      {
+        "type": "loop",
+        "aspect": "1280/720",
+        "src": "assets/video/pulse-v1-units.mp4",
+        "poster": "assets/img/pulse-v1-units-1280x720.webp",
+        "caption": "The motorized bases at floor level",
+        "alt": "Low view of black half-round bases with moving antennae on a concrete floor"
+      },
+      {
+        "type": "loop",
+        "aspect": "1280/720",
+        "src": "assets/video/pulse-v1-inside.mp4",
+        "poster": "assets/img/pulse-v1-inside-1280x720.webp",
+        "caption": "View from within the field",
+        "alt": "Low view between black bases and cables, with the antennae twitching and the exhibition hall beyond"
+      }
+    ],
+    [
+      {
+        "type": "loop",
+        "aspect": "1280/720",
+        "src": "assets/video/pulse-v1-field.mp4",
+        "poster": "assets/img/pulse-v1-field-1280x720.webp",
+        "caption": "The field from above",
+        "alt": "View from above of curved rows of antennae moving on a concrete floor"
+      },
+      {
+        "type": "vimeo",
+        "aspect": "1280/682",
+        "id": "194748274",
+        "title": "Pulse v1, opening night",
+        "poster": "assets/img/pulse-v1-opening-1280x682.webp",
+        "caption": "Opening night, Bi City Biennale of Urbanism &amp; Architecture"
       }
     ],
     [
@@ -96,11 +153,28 @@
         "aspect": "1920/1080",
         "src": "assets/video/3xwembakKPlc19nKXfPIuv.mp4",
         "poster": "assets/img/eep3v6qrcnZc3olUQay5Gj-1920x1080.webp",
+        "caption": "How it works. As the scanner passes each antenna, it checks for people in that antenna’s zone, and moves only the antennae with no one present.",
         "alt": "Plan of the antenna field, with a scanning line lighting one row in orange and people standing around the edge"
       }
     ]
   ],
   "dev": [
+    {
+      "type": "vimeo",
+      "aspect": "1280/720",
+      "id": "194772784",
+      "title": "Pulse v1 simulation",
+      "poster": "assets/img/pulse-v1-simulation-1280x720.webp",
+      "caption": "Simulation of the field"
+    },
+    {
+      "type": "vimeo",
+      "aspect": "1280/720",
+      "id": "138307927",
+      "title": "Pulse v1 behaviour test",
+      "poster": "assets/img/pulse-v1-behaviour-1280x720.webp",
+      "caption": "Behaviour test for the physics simulation"
+    },
     {
       "type": "image",
       "aspect": "960/720",
@@ -120,6 +194,66 @@
       "h": "720",
       "caption": "Numbered cables for the antennae",
       "alt": "Bundles of red, white and black cables with numbered plugs, spread over a table below a row of green circuit boards"
+    },
+    {
+      "type": "image",
+      "aspect": "720/960",
+      "src": "assets/img/pulse-v1-dev-assembly-720x960.webp",
+      "zoom": "assets/img/pulse-v1-dev-assembly-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Assembling the antennae on site",
+      "alt": "Row of black antennae laid along a table, with people working at the far end"
+    },
+    {
+      "type": "image",
+      "aspect": "960/851",
+      "src": "assets/img/pulse-v1-dev-floor-960x851.webp",
+      "zoom": "assets/img/pulse-v1-dev-floor-1920x1702.webp",
+      "w": "960",
+      "h": "851",
+      "caption": "Units and wiring sorted on the floor",
+      "alt": "Black antenna units and bundles of cable in groups on a concrete floor"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/pulse-v1-dev-lines-960x720.webp",
+      "zoom": "assets/img/pulse-v1-dev-lines-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "First row in place on the taped layout",
+      "alt": "Short arc of black units on a concrete floor, with orange tape lines fanning out from it"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/pulse-v1-dev-bases-960x720.webp",
+      "zoom": "assets/img/pulse-v1-dev-bases-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "All the bases set out along the lines",
+      "alt": "Half circle of round black bases on orange lines of tape, against a yellow wall"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/pulse-v1-dev-wiring-960x720.webp",
+      "zoom": "assets/img/pulse-v1-dev-wiring-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Wiring the units",
+      "alt": "Rows of black units covered in loose red and black cable, their antennae standing against a yellow wall"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/pulse-v1-dev-scanner-960x720.webp",
+      "zoom": "assets/img/pulse-v1-dev-scanner-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Checking the scanner against the field",
+      "alt": "Laser scanner on a metal bracket in the foreground, looking down over rows of antenna units"
     }
   ]
 }

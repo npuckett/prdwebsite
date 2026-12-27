@@ -8,7 +8,8 @@
     "flip-dot-research",
     "blackbox",
     "fab-nodes",
-    "kinect-research-framework"
+    "kinect-research-framework",
+    "massive"
   ],
   "types": [
     "Lighting & Show Control",
@@ -460,7 +461,8 @@
       "year": "2010",
       "description": "Animation-based control for multi-robot coordination",
       "usedIn": [
-        "robotic-folding"
+        "robotic-folding",
+        "cybergardening"
       ],
       "minor": true,
       "image": {
@@ -479,6 +481,15 @@
         "xiamen-energy-masterplan"
       ],
       "minor": true
+    },
+    {
+      "name": "Massive Agent Studies",
+      "kind": "software",
+      "type": "Modelling & Simulation",
+      "stack": "Massive",
+      "year": "2008–10",
+      "description": "Film crowd software used to create adaptive architectural structures",
+      "page": "massive"
     },
     {
       "name": "Breath to Light",
@@ -601,6 +612,21 @@
       "year": "2014",
       "description": "3D-printable linear actuators and modular, custom fabrication systems",
       "page": "fab-nodes"
+    },
+    {
+      "name": "Project BlackBox",
+      "kind": "hardware",
+      "type": "Fabrication",
+      "stack": "",
+      "year": "2012",
+      "description": "UV curing machine for making sheets of shape memory polymer",
+      "page": "blackbox",
+      "usedIn": [
+        "responsive-polymers"
+      ],
+      "image": {
+        "src": "assets/img/blackbox-glow-960x540.webp"
+      }
     },
     {
       "name": "Kinect Research Framework",

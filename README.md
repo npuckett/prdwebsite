@@ -65,10 +65,12 @@ plus `/`, `/about`, and `/drawings`. `/tools` and
 - `body` — a list of paragraphs (inline `<em>`, `<strong>`, `<a>` allowed).
 - `media` — a list of rows, each a list of items. Items in a row share a
   height automatically from their `aspect`; the first row is the page's lead.
-  Item types are `image`, `video` (self-hosted) and `vimeo` (`id`, `title`,
-  `poster`; the player loads only on click).
-- `dev` — optional list of images of the work being made, shown small in a Dev
-  section under the main pictures. Same fields as an `image` in `media`.
+  Item types are `image`, `video` (self-hosted), `loop` (a short silent clip
+  that plays in place) and `vimeo` (`id`, `title`, `poster`; the player loads
+  only on click).
+- `dev` — optional flat list of the work being made, shown small in a Dev
+  section under the main pictures. Takes the same items as `media`.
+- `caption` — every picture and film has one, with the photographer if known.
 - `alt` (on a media item or drawing) — one plain sentence on what the picture or
   film shows, for visitors who can't see it. Without it the caption is used.
 
@@ -85,8 +87,8 @@ Prev/next links follow that order.
   project page's thumbnail
   Add `vimeo`, a film's id, to play the film in place with `src` as poster
 - `page` — slug of its project page
-- `usedIn` — slugs of works it ran in; also adds a "Tools" credit to those
-  project pages
+- `usedIn` — slugs of works it ran in; adds a "Tools" credit and a Tools
+  section to those project pages, and a "Used in" credit to the tool's page
 - `repo`, `link` — shown as Code and Site
 - `credits` — list of `{ role, name }`
 

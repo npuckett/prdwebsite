@@ -47,6 +47,7 @@
         "aspect": "1920/1080",
         "src": "assets/video/jBclXnSaRoJdq6mkhrMy6u.mp4",
         "poster": "assets/img/cGmLgfmhm1QgpFmmt10zf4-1920x1080.webp",
+        "caption": "Air Bubble at night, with the light responding to movement inside",
         "alt": "Large inflatable dome of translucent white ribs, lit from within at night"
       }
     ],
@@ -59,6 +60,7 @@
         "zoom": "assets/img/airbubble-dusk-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "On site in Glasgow for COP26",
         "alt": "The inflatable dome glowing at dusk on a paved square, with a row of black sensor mounts along its base"
       },
       {
@@ -69,6 +71,7 @@
         "zoom": "assets/img/airbubble-skin-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "The lit skin from outside",
         "alt": "Glowing ribbed side of the inflatable at night, beside a curved glass building lit blue and green"
       }
     ],
@@ -81,6 +84,7 @@
         "zoom": "assets/img/airbubble-inside-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "Spotlights along the algae tubes",
         "alt": "Inside the inflatable, clear floor tubes curve up into the wall with small points of white light along the edge"
       },
       {
@@ -91,6 +95,7 @@
         "zoom": "assets/img/d7134dcI18kfDbc8401M7K-2000x1500.webp",
         "w": "960",
         "h": "720",
+        "caption": "Children playing on the inflated floor",
         "alt": "Children sitting on the clear inflated floor under a tall ribbed vault, with two adults standing beside them"
       }
     ],
@@ -103,6 +108,7 @@
         "zoom": "assets/img/bt6CrwXLlFgbB7rBABpqR9-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "A sensor on the inflatable skin",
         "alt": "Sensor box glowing purple on the wet plastic skin, with a line of lights along the ground below"
       },
       {
@@ -113,6 +119,7 @@
         "zoom": "assets/img/airbubble-sensor-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "Each sensor reads how the skin moves and deforms",
         "alt": "Close view of a clear-lidded sensor box with a blue light, cabled and fixed to the plastic skin"
       }
     ],
@@ -122,6 +129,7 @@
         "aspect": "1920/1080",
         "src": "assets/video/4VOZBH3JQdNgqQPClHpKil.mp4",
         "poster": "assets/img/6wf18UBKLcYg15jj8p2npR-1920x1080.webp",
+        "caption": "Control software for the 24 spotlights",
         "alt": "Control screen with sliders beside a plan of the inflatable, its two sides highlighted in green and labelled with DMX channels"
       },
       {
@@ -132,11 +140,22 @@
         "zoom": "assets/img/airbubble-interface-2880x2160.webp",
         "w": "960",
         "h": "720",
+        "caption": "Running the control software on site",
         "alt": "Laptop showing the control software, outdoors in front of the inflatable"
       }
     ]
   ],
   "dev": [
+    {
+      "type": "image",
+      "aspect": "960/960",
+      "src": "assets/img/airbubble-dev-glasgow-960x960.webp",
+      "zoom": "assets/img/airbubble-dev-glasgow-1920x1920.webp",
+      "w": "960",
+      "h": "960",
+      "caption": "Temporary workspace in Glasgow",
+      "alt": "Table in front of a fireplace with a laptop, blue-lit sensor boxes and stacked controllers, and coils of black cable on the carpet"
+    },
     {
       "type": "image",
       "aspect": "960/659",
