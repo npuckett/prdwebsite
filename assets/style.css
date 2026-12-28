@@ -848,6 +848,17 @@ figcaption {
   color: var(--muted);
 }
 
+.pub-text .pub-advisee {
+  color: var(--muted);
+}
+
+.pub-advisee a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.pub-advisee a:hover,
 .pub-projects a {
   color: var(--fg);
 }

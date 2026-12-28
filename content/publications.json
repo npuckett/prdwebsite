@@ -3,6 +3,7 @@
   "lede": "Papers, book chapters and articles by Nick Puckett and collaborators, and books that feature the projects.",
   "types": [
     "Papers",
+    "Graduate advisee papers",
     "Book chapters",
     "Articles and catalogues",
     "Projects in books"
@@ -26,7 +27,7 @@
     },
     {
       "year": "2025",
-      "type": "Papers",
+      "type": "Graduate advisee papers",
       "title": "SOFT OBJECTS: Prototyping for Tactile Interpersonal Communication",
       "authors": [
         "Mona Safari",
@@ -35,11 +36,16 @@
       ],
       "venue": "Proceedings of the 2025 ACM Designing Interactive Systems Conference",
       "pages": "331–346",
-      "link": "https://doi.org/10.1145/3715336.3735440"
+      "link": "https://doi.org/10.1145/3715336.3735440",
+      "advisee": {
+        "name": "Mona Safari",
+        "site": "https://www.monasafari.com/",
+        "thesis": "https://www.dfthesis.com/mona-safari"
+      }
     },
     {
       "year": "2025",
-      "type": "Papers",
+      "type": "Graduate advisee papers",
       "title": "SYMBIONT: Designing Bioinspired Objects for Tactile Interpersonal Communication",
       "authors": [
         "Mona Safari",
@@ -48,11 +54,16 @@
       ],
       "venue": "Companion Publication of the 2025 ACM Designing Interactive Systems Conference",
       "pages": "222–225",
-      "link": "https://doi.org/10.1145/3715668.3735614"
+      "link": "https://doi.org/10.1145/3715668.3735614",
+      "advisee": {
+        "name": "Mona Safari",
+        "site": "https://www.monasafari.com/",
+        "thesis": "https://www.dfthesis.com/mona-safari"
+      }
     },
     {
       "year": "2024",
-      "type": "Papers",
+      "type": "Graduate advisee papers",
       "title": "Real-Time Generative Storytelling Through Tangible AI: An Experimental Paradigm for Spatial Computing and Human–AI Interaction",
       "authors": [
         "Shipra Balasubramani",
@@ -60,11 +71,15 @@
         "Alexis Morris"
       ],
       "venue": "AMPS Proceedings Series 41.2, Society. Spaces. Screens",
-      "link": "https://amps-research.com/event/society-spaces-screens/schedule/places-pasts-presents-ii/real-time-generative-storytelling-through-tangible-ai-an-experimental-paradigm-for-spatial-computing-and-human-ai-interaction/"
+      "link": "https://amps-research.com/event/society-spaces-screens/schedule/places-pasts-presents-ii/real-time-generative-storytelling-through-tangible-ai-an-experimental-paradigm-for-spatial-computing-and-human-ai-interaction/",
+      "advisee": {
+        "name": "Shipra Balasubramani",
+        "thesis": "https://www.dfthesis.com/shipra-balasubramani"
+      }
     },
     {
       "year": "2024",
-      "type": "Papers",
+      "type": "Graduate advisee papers",
       "title": "Context-specific Design Methods and Techniques for Developing Mixed Reality Retail Store Environments",
       "authors": [
         "Sunidhi Naik",
@@ -73,7 +88,11 @@
       ],
       "venue": "IEEE International Symposium on Mixed and Augmented Reality (ISMAR) Adjunct Proceedings",
       "pages": "176–180",
-      "link": "https://doi.org/10.1109/ismar-adjunct64951.2024.00045"
+      "link": "https://doi.org/10.1109/ismar-adjunct64951.2024.00045",
+      "advisee": {
+        "name": "Sunidhi Naik",
+        "thesis": "https://www.dfthesis.com/sunidhi-naik"
+      }
     },
     {
       "year": "2023",

@@ -654,6 +654,12 @@ function publicationRow(p, depth) {
   const about = (p.projects || []).map(
     (s) => `<li><a href="${esc(link('/' + s, depth))}">${esc(projects.get(s).title)}</a></li>`
   );
+  // A paper from a student's thesis says whose project it is.
+  const out = (href, text) => (href ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${text}</a>` : text);
+  const by = p.advisee;
+  const thesis = by
+    ? `            <p class="pub-advisee">${out(by.site, esc(by.name))}’s ${out(by.thesis, 'MDes thesis project')}. Nick Puckett, advisor.</p>\n`
+    : '';
   // Tools that name this entry in `publication` are linked after the projects.
   const made = tools.index
     .filter((t) => t.publication === p.title)
@@ -663,7 +669,7 @@ function publicationRow(p, depth) {
           <div class="pub-text">
             <h2>${title}</h2>
 ${p.authors ? `            <p>${esc(p.authors.join(', '))}</p>\n` : ''}            <p class="pub-venue">${venue.join(', ')}</p>
-          </div>
+${thesis}          </div>
 ${about.length || made.length ? `          <ul class="pub-projects meta" aria-label="${made.length ? 'Projects and tools' : 'Projects'}">${[...about, ...made].join('')}</ul>\n` : ''}        </li>`;
 }
 
