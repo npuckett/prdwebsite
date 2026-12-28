@@ -12,7 +12,7 @@
  *   projects/<slug>.json one page each (section: "work" | "tools")
  *   drawings.json        flat list of items, each optionally tagged with a project slug
  *   publications.json    papers, chapters and articles, each naming the projects it covers
- *   about.json           bio
+ *   about.json           bio, positions and education
  */
 'use strict';
 
@@ -693,6 +693,29 @@ ${newest.map((p) => publicationRow(p, depth)).join('\n')}
   });
 }
 
+/* One group of positions or degrees, newest first. */
+function positionBlock(group) {
+  return `      <section class="page-block">
+        <header>
+          <h2>${esc(group.label)}</h2>
+        </header>
+        <ul class="positions">
+${group.items
+  .map(
+    (p) => `          <li>
+            <p class="meta">${esc(p.years)}</p>
+            <div>
+              <h3>${esc(p.place)}</h3>
+${p.roles.map((r) => `              <p>${esc(r)}</p>`).join('\n')}
+            </div>
+          </li>`
+  )
+  .join('\n')}
+        </ul>
+      </section>
+`;
+}
+
 function renderAbout() {
   const depth = 1;
   return page({
@@ -719,7 +742,7 @@ ${site.social.map((s) => `              <dd><a href="${esc(s.url)}" target="_bla
 ${about.body.map((b) => `          <p>${b}</p>`).join('\n')}
         </div>
       </div>
-    </section>`,
+${(about.positions || []).map(positionBlock).join('')}    </section>`,
   });
 }
 

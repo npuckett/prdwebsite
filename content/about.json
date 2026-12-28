@@ -5,6 +5,106 @@
   "imageAlt": "Person with short dark hair and a beard, working at a laptop behind a table covered in cables, under green lights",
   "email": "info@puckettrand.com",
   "body": [
-    "Nick Puckett is the founding director of Puckett Research &amp; Design, a design practice that explores near-future speculative design for the built environment through the creation of new tools and technologies that radically alter the process and product of design. This collaborative research spans software, robotics, biological agents, chemical engineering, and material behaviour to generate new potentials for the design of intelligent environments. Before founding Puckett Research &amp; Design, he worked as an architect and software developer at Zaha Hadid Architects. Nick is currently an Associate Professor in the Digital Futures undergraduate program at OCAD University. He has previously taught at institutions including The Architectural Association, The Royal College of Art, SCI-Arc, The University of Kentucky, The University of Innsbruck, and The University of Westminster."
+    "Nick Puckett designs and builds interactive installations, wearable devices, and machines. The work explores how spaces, materials, and objects can sense the people around them and respond.",
+    "He started Puckett Research &amp; Design in 2005, after working at Zaha Hadid Architects in London. Projects are usually made collaboratively with people from many fields, including architects, engineers, lighting and costume designers, dancers, and opera singers. Developing open source hardware and software is a central part of the practice, with new tools shared for others to use and build on.",
+    "He is an Associate Professor in Digital Futures at OCAD University in Toronto, where he co-directs the Social Body Lab."
+  ],
+  "positions": [
+    {
+      "label": "Professional",
+      "items": [
+        {
+          "years": "2005–present",
+          "place": "Puckett Research & Design",
+          "roles": [
+            "Founder and Director"
+          ]
+        },
+        {
+          "years": "2004–2005",
+          "place": "Zaha Hadid Architects, London",
+          "roles": [
+            "Architectural Designer"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Academic",
+      "items": [
+        {
+          "years": "2012–present",
+          "place": "OCAD University, Toronto",
+          "roles": [
+            "Associate Professor, Digital Futures",
+            "Co-director, Social Body Lab",
+            "Associate Director, Global Centre for Climate Action",
+            "Chair, Digital Futures undergraduate program, 2015–2022"
+          ]
+        },
+        {
+          "years": "2009–2012",
+          "place": "University of Kentucky, Lexington",
+          "roles": [
+            "Assistant Professor, Architecture and Engineering"
+          ]
+        },
+        {
+          "years": "2010–2011",
+          "place": "SCI-Arc, Los Angeles",
+          "roles": [
+            "Visiting Faculty, XLab graduate program"
+          ]
+        },
+        {
+          "years": "2005–2009",
+          "place": "Architectural Association, London",
+          "roles": [
+            "Unit Master, First Year",
+            "Lecturer, Media Studies"
+          ]
+        },
+        {
+          "years": "2008–2009",
+          "place": "University of Westminster, London",
+          "roles": [
+            "Visiting Lecturer, Architecture"
+          ]
+        },
+        {
+          "years": "2007–2009",
+          "place": "University of Innsbruck",
+          "roles": [
+            "Visiting Faculty, Institute for Experimental Architecture"
+          ]
+        },
+        {
+          "years": "2004–2007",
+          "place": "Royal College of Art, London",
+          "roles": [
+            "Visiting Lecturer, Industrial Design Engineering"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Education",
+      "items": [
+        {
+          "years": "2004",
+          "place": "Architectural Association, London",
+          "roles": [
+            "Master of Architecture and Urbanism, Design Research Lab"
+          ]
+        },
+        {
+          "years": "2002",
+          "place": "Savannah College of Art and Design",
+          "roles": [
+            "Bachelor of Architecture, cum laude"
+          ]
+        }
+      ]
+    }
   ]
 }
