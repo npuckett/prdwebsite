@@ -10,6 +10,43 @@
   ],
   "items": [
     {
+      "year": "2026",
+      "type": "Graduate advisee papers",
+      "title": "Catlike: Soft Pneumatic Wearables on the Voluntary Spectrum of Bodily Signals",
+      "authors": [
+        "Jiaxi (Thea) Lu",
+        "Kate Hartman",
+        "Nick Puckett"
+      ],
+      "venue": "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+      "pages": "932–936",
+      "link": "https://doi.org/10.1145/3798063.3838838",
+      "advisee": {
+        "name": "Thea Lu",
+        "site": "https://thealujx.com/",
+        "thesis": "https://www.dfthesis.com/thea-lu"
+      }
+    },
+    {
+      "year": "2026",
+      "type": "Graduate advisee papers",
+      "title": "All You Can Seal: Heat-Sealing Soft Pneumatic Units on an Unmodified Bambu Lab 3D Printer",
+      "authors": [
+        "Jiaxi (Thea) Lu",
+        "Kate Hartman",
+        "Nick Puckett",
+        "Hanqing Zhao"
+      ],
+      "venue": "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+      "pages": "782–786",
+      "link": "https://doi.org/10.1145/3798063.3837159",
+      "advisee": {
+        "name": "Thea Lu",
+        "site": "https://thealujx.com/",
+        "thesis": "https://www.dfthesis.com/thea-lu"
+      }
+    },
+    {
       "year": "2025",
       "type": "Articles and catalogues",
       "title": "Networked Light-Up Costumes",
@@ -123,6 +160,24 @@
       "projects": [
         "pulse2"
       ]
+    },
+    {
+      "year": "2018",
+      "type": "Graduate advisee papers",
+      "title": "Your Body of Water: A Display that Visualizes Aesthetic Heart Rate Data from a 3D Camera",
+      "authors": [
+        "Lee Jones",
+        "Paula Gardner",
+        "Nick Puckett"
+      ],
+      "venue": "Proceedings of the Twelfth International Conference on Tangible, Embedded, and Embodied Interaction",
+      "pages": "286–291",
+      "link": "https://doi.org/10.1145/3173225.3173284",
+      "advisee": {
+        "name": "Lee Jones",
+        "site": "https://leejones.ca/",
+        "thesis": "https://openresearch.ocadu.ca/id/eprint/2151/"
+      }
     },
     {
       "year": "2014",

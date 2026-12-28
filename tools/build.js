@@ -154,7 +154,7 @@ function card(p, depth) {
 /** Side list that filters the sheet next to it. */
 function filterList(label, total, entries) {
   const button = (id, text, count, on) =>
-    `<button type="button" data-filter="${esc(id)}" aria-pressed="${on}">${esc(text)} <span>${count}</span></button>`;
+    `<button type="button" data-filter="${esc(id)}" aria-pressed="${on}">${esc(text)}${count == null ? '' : ` <span>${count}</span>`}</button>`;
   return `      <nav class="side" aria-label="${esc(label)}">
         <ul>
           <li>${button('', 'All', total, true)}</li>
@@ -692,12 +692,8 @@ function renderPublications() {
       <h1 class="sr-only">Publications</h1>
 ${filterList(
   'Filter by type',
-  newest.length,
-  publications.types.map((type) => ({
-    id: slugify(type),
-    label: type,
-    count: newest.filter((p) => p.type === type).length,
-  }))
+  null,
+  publications.types.map((type) => ({ id: slugify(type), label: type }))
 )}
       <ol class="sheet sheet--pubs">
 ${newest.map((p) => publicationRow(p, depth)).join('\n')}
