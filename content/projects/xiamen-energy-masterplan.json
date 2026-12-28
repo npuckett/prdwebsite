@@ -70,11 +70,12 @@
       },
       {
         "type": "image",
-        "aspect": "12/7",
-        "src": "assets/img/6RsrCEkRa25fhPBiYC1hTv-960x560.webp",
-        "zoom": "assets/img/6RsrCEkRa25fhPBiYC1hTv-1200x700.webp",
+        "aspect": "1300/868",
+        "src": "assets/img/xiamen-exhibit-960x641.webp",
+        "srcset": "assets/img/xiamen-exhibit-960x641.webp 1x, assets/img/xiamen-exhibit-1300x868.webp 2x",
+        "zoom": "assets/img/xiamen-exhibit-1300x868.webp",
         "w": "960",
-        "h": "560",
+        "h": "641",
         "caption": "The model, with a screen for detailed information",
         "alt": "The model from a low angle, lit pink and blue, with a screen on a stand behind it"
       }
@@ -82,21 +83,34 @@
     [
       {
         "type": "image",
-        "aspect": "12/7",
-        "src": "assets/img/5ZeNQbqtYmNbLYoGVOF4QY-960x560.webp",
-        "zoom": "assets/img/5ZeNQbqtYmNbLYoGVOF4QY-1200x700.webp",
+        "aspect": "2880/1920",
+        "src": "assets/img/xiamen-lights-960x640.webp",
+        "srcset": "assets/img/xiamen-lights-960x640.webp 1x, assets/img/xiamen-lights-1920x1280.webp 2x",
+        "zoom": "assets/img/xiamen-lights-2880x1920.webp",
         "w": "960",
-        "h": "560",
+        "h": "640",
         "caption": "Light through the roads and buildings",
         "alt": "Close view of the model from above, with roads and buildings lit in pink, blue and yellow"
       },
       {
         "type": "image",
-        "aspect": "12/7",
-        "src": "assets/img/9hmbw55vwHBeOjG0nyY8cR-960x560.webp",
-        "zoom": "assets/img/9hmbw55vwHBeOjG0nyY8cR-1200x700.webp",
+        "aspect": "2880/1920",
+        "src": "assets/img/xiamen-blocks-960x640.webp",
+        "srcset": "assets/img/xiamen-blocks-960x640.webp 1x, assets/img/xiamen-blocks-1920x1280.webp 2x",
+        "zoom": "assets/img/xiamen-blocks-2880x1920.webp",
         "w": "960",
-        "h": "560",
+        "h": "640",
+        "caption": "City blocks against the light",
+        "alt": "Close view of the model from above, with small building blocks in shadow against surfaces glowing blue and red"
+      },
+      {
+        "type": "image",
+        "aspect": "2880/1920",
+        "src": "assets/img/xiamen-unlit-960x640.webp",
+        "srcset": "assets/img/xiamen-unlit-960x640.webp 1x, assets/img/xiamen-unlit-1920x1280.webp 2x",
+        "zoom": "assets/img/xiamen-unlit-2880x1920.webp",
+        "w": "960",
+        "h": "640",
         "caption": "The model unlit",
         "alt": "The unlit white relief model, with hills, dense buildings and gaps where its sections meet"
       }

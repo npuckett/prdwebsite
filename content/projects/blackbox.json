@@ -62,6 +62,19 @@
     [
       {
         "type": "image",
+        "aspect": "2880/1393",
+        "src": "assets/img/blackbox-cure-1920x929.webp",
+        "srcset": "assets/img/blackbox-cure-1920x929.webp 1x, assets/img/blackbox-cure-2880x1393.webp 1.5x",
+        "zoom": "assets/img/blackbox-cure-2880x1393.webp",
+        "w": "1920",
+        "h": "929",
+        "caption": "The lights passing under the mould",
+        "alt": "Close view inside the dark machine: a white frame lit from below by a row of bright blue-white lights"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "137/80",
         "src": "assets/img/1kI6c6r05Gvd35d65t8516-959x560.webp",
         "zoom": "assets/img/1kI6c6r05Gvd35d65t8516-1200x701.webp",

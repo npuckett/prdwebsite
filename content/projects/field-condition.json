@@ -135,11 +135,12 @@
     [
       {
         "type": "image",
-        "aspect": "12/7",
-        "src": "assets/img/3YI45FvcMfLb5UvJsNTdb1-960x560.webp",
-        "zoom": "assets/img/3YI45FvcMfLb5UvJsNTdb1-1200x700.webp",
-        "w": "960",
-        "h": "560",
+        "aspect": "2160/2880",
+        "src": "assets/img/field-condition-pushing-720x960.webp",
+        "srcset": "assets/img/field-condition-pushing-720x960.webp 1x, assets/img/field-condition-pushing-1440x1920.webp 2x",
+        "zoom": "assets/img/field-condition-pushing-2160x2880.webp",
+        "w": "720",
+        "h": "960",
         "caption": "The mower is pushed by hand while the motors shape the cut",
         "alt": "Person standing behind the wheeled mower frame on a lawn, with a laptop mounted on top"
       },

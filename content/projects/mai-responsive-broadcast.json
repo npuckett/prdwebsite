@@ -74,21 +74,23 @@
     [
       {
         "type": "image",
-        "aspect": "12/7",
-        "src": "assets/img/0a2MSJK7OwMeCji4QiSdCT-960x560.webp",
-        "zoom": "assets/img/0a2MSJK7OwMeCji4QiSdCT-1200x700.webp",
+        "aspect": "2880/1611",
+        "src": "assets/img/mai-basel-960x537.webp",
+        "srcset": "assets/img/mai-basel-960x537.webp 1x, assets/img/mai-basel-1920x1074.webp 2x",
+        "zoom": "assets/img/mai-basel-2880x1611.webp",
         "w": "960",
-        "h": "560",
+        "h": "537",
         "caption": "The pavilion holds seven connected chambers",
         "alt": "The red MAI pavilion behind a round pool with a black metal fountain sculpture"
       },
       {
         "type": "image",
-        "aspect": "12/7",
-        "src": "assets/img/ckvfmuMpKtnfYXZKaLEMxt-960x560.webp",
-        "zoom": "assets/img/ckvfmuMpKtnfYXZKaLEMxt-1200x700.webp",
+        "aspect": "2880/1881",
+        "src": "assets/img/mai-placement-960x627.webp",
+        "srcset": "assets/img/mai-placement-960x627.webp 1x, assets/img/mai-placement-1920x1254.webp 2x",
+        "zoom": "assets/img/mai-placement-2880x1881.webp",
         "w": "960",
-        "h": "560",
+        "h": "627",
         "caption": "Cameras, RFID readers, and the view from each chamber",
         "alt": "Two cutaway models of the red hexagonal chambers, one showing camera positions and the other RFID readers, above a strip of seven camera views"
       }

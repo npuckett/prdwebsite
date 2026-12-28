@@ -71,9 +71,9 @@
       {
         "type": "image",
         "aspect": "2160/2880",
-        "src": "assets/img/metafolly-tablet-720x960.webp",
-        "srcset": "assets/img/metafolly-tablet-720x960.webp 1x, assets/img/metafolly-tablet-1440x1920.webp 2x",
-        "zoom": "assets/img/metafolly-tablet-2160x2880.webp",
+        "src": "assets/img/metafolly-interface-720x960.webp",
+        "srcset": "assets/img/metafolly-interface-720x960.webp 1x, assets/img/metafolly-interface-1440x1920.webp 2x",
+        "zoom": "assets/img/metafolly-interface-2160x2880.webp",
         "w": "720",
         "h": "960",
         "caption": "Tablet controls for the installation",
@@ -92,6 +92,17 @@
       }
     ],
     [
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/metafolly-panels-960x720.webp",
+        "srcset": "assets/img/metafolly-panels-960x720.webp 1x, assets/img/metafolly-panels-1920x1440.webp 2x",
+        "zoom": "assets/img/metafolly-panels-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "The cut panels up close",
+        "alt": "Close view of translucent plastic panels cut with fine petal-like slots and folded together"
+      },
       {
         "type": "video",
         "aspect": "1280/720",
@@ -120,11 +131,12 @@
       },
       {
         "type": "image",
-        "aspect": "91/53",
-        "src": "assets/img/aGoE3uUrp9ld9N1BSmG4rL-1001x583.webp",
-        "zoom": "assets/img/aGoE3uUrp9ld9N1BSmG4rL-1200x700.webp",
-        "w": "1001",
-        "h": "583",
+        "aspect": "2880/1270",
+        "src": "assets/img/metafolly-delays-960x423.webp",
+        "srcset": "assets/img/metafolly-delays-960x423.webp 1x, assets/img/metafolly-delays-1920x846.webp 2x",
+        "zoom": "assets/img/metafolly-delays-2880x1270.webp",
+        "w": "960",
+        "h": "423",
         "caption": "Order of the delay within each of the four groups",
         "alt": "Chart of four coloured groups of sensors, each stepping down in order of delay"
       }
@@ -183,9 +195,10 @@
     },
     {
       "type": "image",
-      "aspect": "720/960",
-      "src": "assets/img/metafolly-dev-sensor-720x960.webp",
-      "zoom": "assets/img/metafolly-dev-sensor-1440x1920.webp",
+      "aspect": "2160/2880",
+      "src": "assets/img/metafolly-dev-sensor-close-720x960.webp",
+      "srcset": "assets/img/metafolly-dev-sensor-close-720x960.webp 1x, assets/img/metafolly-dev-sensor-close-1440x1920.webp 2x",
+      "zoom": "assets/img/metafolly-dev-sensor-close-2160x2880.webp",
       "w": "720",
       "h": "960",
       "caption": "Sensor at the foot of the structure",

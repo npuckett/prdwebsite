@@ -47,6 +47,19 @@
     [
       {
         "type": "image",
+        "aspect": "2500/1790",
+        "src": "assets/img/urban-algae-folly-evening-1920x1375.webp",
+        "srcset": "assets/img/urban-algae-folly-evening-1920x1375.webp 1x, assets/img/urban-algae-folly-evening-2500x1790.webp 1.3x",
+        "zoom": "assets/img/urban-algae-folly-evening-2500x1790.webp",
+        "w": "1920",
+        "h": "1375",
+        "caption": "The Folly in the evening",
+        "alt": "White canopy of triangular panels on tapered legs, lit green at dusk, with visitors walking around it"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "2160/2880",
         "src": "assets/img/urban-algae-folly-below-720x960.webp",
         "srcset": "assets/img/urban-algae-folly-below-720x960.webp 1x, assets/img/urban-algae-folly-below-1440x1920.webp 2x",
@@ -71,31 +84,23 @@
     [
       {
         "type": "image",
-        "aspect": "961/559",
-        "src": "assets/img/1gr8KieyIHtd4TqYEipNXX-961x559.webp",
-        "zoom": "assets/img/1gr8KieyIHtd4TqYEipNXX-1200x699.webp",
-        "w": "961",
-        "h": "559",
-        "caption": "The Folly in the evening",
-        "alt": "White canopy of triangular panels on tapered legs, lit green at dusk, with visitors walking around it"
-      },
-      {
-        "type": "image",
-        "aspect": "959/559",
-        "src": "assets/img/aumVAQ2gMEWb55DhMQLRSD-959x559.webp",
-        "zoom": "assets/img/aumVAQ2gMEWb55DhMQLRSD-1200x700.webp",
-        "w": "959",
-        "h": "559",
+        "aspect": "1920/1080",
+        "src": "assets/img/urban-algae-folly-sensors-960x540.webp",
+        "srcset": "assets/img/urban-algae-folly-sensors-960x540.webp 1x, assets/img/urban-algae-folly-sensors-1920x1080.webp 2x",
+        "zoom": "assets/img/urban-algae-folly-sensors-1920x1080.webp",
+        "w": "960",
+        "h": "540",
         "caption": "Sensor zones, in pink, and the equipment below ground",
         "alt": "Model of the canopy with green panels, pink wedges showing the sensor zones and equipment below the ground"
       },
       {
         "type": "image",
-        "aspect": "943/550",
-        "src": "assets/img/kwMaCksFp5RcYFYo4KI7yp-943x550.webp",
-        "zoom": "assets/img/kwMaCksFp5RcYFYo4KI7yp-1200x700.webp",
-        "w": "943",
-        "h": "550",
+        "aspect": "2880/1846",
+        "src": "assets/img/urban-algae-folly-wiring-960x615.webp",
+        "srcset": "assets/img/urban-algae-folly-wiring-960x615.webp 1x, assets/img/urban-algae-folly-wiring-1920x1231.webp 2x",
+        "zoom": "assets/img/urban-algae-folly-wiring-2880x1846.webp",
+        "w": "960",
+        "h": "615",
         "caption": "Wiring from the central control panel to the valves, sensors, and tanks",
         "alt": "Wiring diagram linking a central control panel to valves, sensors and three green algae tanks"
       }

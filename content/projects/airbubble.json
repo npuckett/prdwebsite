@@ -54,6 +54,17 @@
     [
       {
         "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/airbubble-night-960x720.webp",
+        "srcset": "assets/img/airbubble-night-960x720.webp 1x, assets/img/airbubble-night-1920x1440.webp 2x",
+        "zoom": "assets/img/airbubble-night-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "Beside the Glasgow Science Centre",
+        "alt": "The ribbed inflatable glowing white at night on a paved square, with a large dark metal dome behind it"
+      },
+      {
+        "type": "image",
         "aspect": "4/3",
         "src": "assets/img/airbubble-dusk-960x720.webp",
         "srcset": "assets/img/airbubble-dusk-960x720.webp 1x, assets/img/airbubble-dusk-1920x1440.webp 2x",
@@ -97,6 +108,17 @@
         "h": "720",
         "caption": "Children playing on the inflated floor",
         "alt": "Children sitting on the clear inflated floor under a tall ribbed vault, with two adults standing beside them"
+      },
+      {
+        "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/airbubble-vault-720x960.webp",
+        "srcset": "assets/img/airbubble-vault-720x960.webp 1x, assets/img/airbubble-vault-1440x1920.webp 2x",
+        "zoom": "assets/img/airbubble-vault-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "caption": "Looking along the inside",
+        "alt": "Inside the inflatable: a tall ribbed vault with clear floor tubes catching points of white light"
       }
     ],
     [
