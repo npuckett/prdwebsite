@@ -135,6 +135,24 @@
   ],
   "dev": [
     {
+      "type": "vimeo",
+      "aspect": "1280/720",
+      "id": "1205919842",
+      "title": "Testing one unit of panels",
+      "poster": "assets/img/dc-dev-panel-test-1280x720.webp",
+      "caption": "Testing one unit from a simple Processing interface"
+    },
+    {
+      "type": "image",
+      "aspect": "960/720",
+      "src": "assets/img/dc-dev-connectors-960x720.webp",
+      "zoom": "assets/img/dc-dev-connectors-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "3D-printed panel connectors, front and back",
+      "alt": "Three Y-shaped printed connectors, one black and two orange, shown from the slotted front in the top row and the flat back below"
+    },
+    {
       "type": "image",
       "aspect": "720/960",
       "src": "assets/img/dc-dev-prototype-720x960.webp",
