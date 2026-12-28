@@ -551,6 +551,7 @@ function toolCell(t, depth, within) {
   const lines = [
     [t.stack || (t.kind === 'hardware' ? 'Hardware' : ''), t.year].filter(Boolean).map(esc).join(', '),
     used && `${within ? 'Also used' : 'Used'} in ${used}`,
+    t.publication && `Published in <a href="${esc(link('/publications', depth))}#${slugify(t.publication)}">${esc(t.publication)}</a>`,
     ...(t.credits || []).map((c) => `${esc(c.role)}: ${esc(c.name)}`),
     t.image && t.image.credit && esc(t.image.credit),
     [
@@ -576,6 +577,7 @@ function renderTools() {
   const depth = 1;
   for (const t of tools.index) {
     if (!tools.types.includes(t.type)) throw new Error(`tools: "${t.name}" has type "${t.type}", not in types`);
+    if (t.publication && !publications.items.some((p) => p.title === t.publication)) throw new Error(`tools: "${t.name}" names unknown publication "${t.publication}"`);
   }
 
   // Key tools first, then newest. Within each, those with a picture lead.
@@ -652,13 +654,17 @@ function publicationRow(p, depth) {
   const about = (p.projects || []).map(
     (s) => `<li><a href="${esc(link('/' + s, depth))}">${esc(projects.get(s).title)}</a></li>`
   );
+  // Tools that name this entry in `publication` are linked after the projects.
+  const made = tools.index
+    .filter((t) => t.publication === p.title)
+    .map((t) => `<li><a href="${esc(link('/tools', depth))}#${slugify(t.name)}">${esc(t.name)}</a></li>`);
   return `        <li id="${slugify(p.title)}" class="pub" data-group="${slugify(p.type)}">
           <p class="meta">${esc(p.year)}</p>
           <div class="pub-text">
             <h2>${title}</h2>
 ${p.authors ? `            <p>${esc(p.authors.join(', '))}</p>\n` : ''}            <p class="pub-venue">${venue.join(', ')}</p>
           </div>
-${about.length ? `          <ul class="pub-projects meta" aria-label="Projects">${about.join('')}</ul>\n` : ''}        </li>`;
+${about.length || made.length ? `          <ul class="pub-projects meta" aria-label="${made.length ? 'Projects and tools' : 'Projects'}">${[...about, ...made].join('')}</ul>\n` : ''}        </li>`;
 }
 
 function renderPublications() {

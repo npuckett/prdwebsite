@@ -296,7 +296,11 @@
       "type": "Lighting & Show Control",
       "stack": "Processing / Arduino",
       "year": "2025",
-      "description": "Wi-Fi control of LED costumes via ArtNet; precursor to PrimusCentral",
+      "description": "Home version of the Robot Wearables lighting system, made for a Make: Magazine article",
+      "usedIn": [
+        "rur"
+      ],
+      "publication": "Networked Light-Up Costumes",
       "repo": "https://github.com/socialbodylab/primus-makeEdition",
       "link": "https://github.com/socialbodylab/primus-makeEdition/releases/latest"
     },
