@@ -109,6 +109,46 @@
   "dev": [
     {
       "type": "image",
+      "aspect": "1440/1920",
+      "src": "assets/img/urban-algae-folly-dev-sketch-720x960.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-sketch-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Working out which sensors control which panels",
+      "alt": "Pencil sketch of the canopy from above with a numbered list of sensors and valves"
+    },
+    {
+      "type": "image",
+      "aspect": "1440/1920",
+      "src": "assets/img/urban-algae-folly-dev-sensor-720x960.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-sensor-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Inside a proximity sensor",
+      "alt": "Metal sensor housing opened in two, joined by thin wires"
+    },
+    {
+      "type": "image",
+      "aspect": "1440/1920",
+      "src": "assets/img/urban-algae-folly-dev-sensors-720x960.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-sensors-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Proximity sensors in their housings",
+      "alt": "Eight metal sensor boxes in two rows on a wooden table"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/urban-algae-folly-dev-valves-960x720.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-valves-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "The nine valves that control the flow of algae",
+      "alt": "Nine black valves with metal boxes laid out in rows beside a coil of cable"
+    },
+    {
+      "type": "image",
       "aspect": "720/960",
       "src": "assets/img/urban-algae-folly-dev-controls-720x960.webp",
       "zoom": "assets/img/urban-algae-folly-dev-controls-1440x1920.webp",
@@ -119,6 +159,16 @@
     },
     {
       "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/urban-algae-folly-dev-box-960x720.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-box-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "The finished control box, reading the sensors",
+      "alt": "Black box with rows of connectors and a small blue screen"
+    },
+    {
+      "type": "image",
       "aspect": "720/960",
       "src": "assets/img/urban-algae-folly-dev-building-720x960.webp",
       "zoom": "assets/img/urban-algae-folly-dev-building-1440x1920.webp",
@@ -126,6 +176,36 @@
       "h": "960",
       "caption": "The canopy going up",
       "alt": "White canopy frame on a tapered leg, with workers in high-visibility vests around it"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/urban-algae-folly-dev-frame-960x720.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-frame-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "The structure on site, before the algae",
+      "alt": "White angular canopy with clear panels on a building site"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/urban-algae-folly-dev-tubes-960x720.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-tubes-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Tubes running up to the ETFE panels",
+      "alt": "Clear ribbed tubes passing through a white frame against a blue sky"
+    },
+    {
+      "type": "image",
+      "aspect": "1440/1920",
+      "src": "assets/img/urban-algae-folly-dev-tanks-720x960.webp",
+      "zoom": "assets/img/urban-algae-folly-dev-tanks-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Tanks and valves below ground",
+      "alt": "Open pit with blue tanks, hoses and red-handled valves"
     }
   ]
 }

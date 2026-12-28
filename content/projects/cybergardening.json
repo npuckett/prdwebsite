@@ -137,6 +137,17 @@
         "h": "720",
         "caption": "Bacteria were grown to a usable size before moving to the model",
         "alt": "Close view of a petri dish of red gel with ridged grey-green growths"
+      },
+      {
+        "type": "image",
+        "aspect": "1280/960",
+        "src": "assets/img/cybergarden-magnifier-960x720.webp",
+        "srcset": "assets/img/cybergarden-magnifier-960x720.webp 1x, assets/img/cybergarden-magnifier-1280x960.webp 2x",
+        "zoom": "assets/img/cybergarden-magnifier-1280x960.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "Bacteria samples under a magnifier",
+        "alt": "Rows of red and orange petri dishes with a magnifying glass on a jointed stand"
       }
     ]
   ],

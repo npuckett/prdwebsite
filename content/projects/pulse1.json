@@ -75,6 +75,30 @@
     ],
     [
       {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/pulse-v1-hall-960x720.webp",
+        "srcset": "assets/img/pulse-v1-hall-960x720.webp 1x, assets/img/pulse-v1-hall-1920x1440.webp 2x",
+        "zoom": "assets/img/pulse-v1-hall-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "In the exhibition hall during the opening",
+        "alt": "Visitors standing near a half circle of black antennae on a concrete floor"
+      },
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/pulse-v1-venue-960x720.webp",
+        "srcset": "assets/img/pulse-v1-venue-960x720.webp 1x, assets/img/pulse-v1-venue-1920x1440.webp 2x",
+        "zoom": "assets/img/pulse-v1-venue-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "The biennale site in Shenzhen",
+        "alt": "Tall concrete frame hung with blue and orange banners reading Re-Living the City"
+      }
+    ],
+    [
+      {
         "type": "loop",
         "aspect": "1280/720",
         "src": "assets/video/pulse-v1-wave.mp4",
@@ -174,6 +198,36 @@
       "title": "Pulse v1 behaviour test",
       "poster": "assets/img/pulse-v1-behaviour-1280x720.webp",
       "caption": "Behaviour test for the physics simulation"
+    },
+    {
+      "type": "image",
+      "aspect": "813/436",
+      "src": "assets/img/pulse-v1-dev-angles-813x436.webp",
+      "zoom": "assets/img/pulse-v1-dev-angles-813x436.webp",
+      "w": "813",
+      "h": "436",
+      "caption": "Plan of the field, with the scanner angle for each line of antennae",
+      "alt": "Half circle of small ovals on orange lines, labeled from 0 to 174 degrees"
+    },
+    {
+      "type": "image",
+      "aspect": "1440/1920",
+      "src": "assets/img/pulse-v1-dev-lidar-720x960.webp",
+      "zoom": "assets/img/pulse-v1-dev-lidar-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "The laser scanner on its geared turntable",
+      "alt": "Laser distance sensor with two lenses on a metal bracket and gear"
+    },
+    {
+      "type": "image",
+      "aspect": "1440/1920",
+      "src": "assets/img/pulse-v1-dev-servos-720x960.webp",
+      "zoom": "assets/img/pulse-v1-dev-servos-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Servo motors for the antennae",
+      "alt": "Blue tray full of small servo motors with orange wires"
     },
     {
       "type": "image",

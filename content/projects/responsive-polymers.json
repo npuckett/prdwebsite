@@ -78,6 +78,43 @@
     [
       {
         "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/polymer-sky-1920x1440.webp",
+        "srcset": "assets/img/polymer-sky-1920x1440.webp 1x, assets/img/polymer-sky-2880x2160.webp 1.5x",
+        "zoom": "assets/img/polymer-sky-2880x2160.webp",
+        "w": "1920",
+        "h": "1440",
+        "caption": "A finished sheet against the window, with its tabs curled open",
+        "alt": "Clear plastic sheet with curling tabs, tinted blue by the sky behind"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/polymer-tabs-960x720.webp",
+        "srcset": "assets/img/polymer-tabs-960x720.webp 1x, assets/img/polymer-tabs-1920x1440.webp 2x",
+        "zoom": "assets/img/polymer-tabs-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "Tabs lifting out of the sheet",
+        "alt": "Close view of curved clear tabs rising from a plastic sheet"
+      },
+      {
+        "type": "image",
+        "aspect": "2400/1600",
+        "src": "assets/img/polymer-sample-960x640.webp",
+        "srcset": "assets/img/polymer-sample-960x640.webp 1x, assets/img/polymer-sample-1920x1280.webp 2x",
+        "zoom": "assets/img/polymer-sample-2400x1600.webp",
+        "w": "960",
+        "h": "640",
+        "caption": "Cut sample between two clips",
+        "alt": "Small clear patterned sheet standing between two metal clips"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "823/617",
         "src": "assets/img/3bVy1XwS9sNdzYgBG4Y5s6-823x617.webp",
         "srcset": "assets/img/3bVy1XwS9sNdzYgBG4Y5s6-823x617.webp 1x, assets/img/3bVy1XwS9sNdzYgBG4Y5s6-1645x1234.webp 2x",
@@ -165,6 +202,16 @@
     ]
   ],
   "dev": [
+    {
+      "type": "image",
+      "aspect": "1280/800",
+      "src": "assets/img/polymer-dev-parameters-960x600.webp",
+      "zoom": "assets/img/polymer-dev-parameters-1280x800.webp",
+      "w": "960",
+      "h": "600",
+      "caption": "What shapes each sheet: temperature, size, and thickness",
+      "alt": "Diagram of four sliders feeding a box labeled Create Polymer, leading to a photo of a sheet"
+    },
     {
       "type": "image",
       "aspect": "960/720",

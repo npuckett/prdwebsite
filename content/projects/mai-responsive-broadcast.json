@@ -98,6 +98,78 @@
     [
       {
         "type": "image",
+        "aspect": "2880/1652",
+        "src": "assets/img/mai-multiview-1920x1101.webp",
+        "srcset": "assets/img/mai-multiview-1920x1101.webp 1x, assets/img/mai-multiview-2880x1652.webp 1.5x",
+        "zoom": "assets/img/mai-multiview-2880x1652.webp",
+        "w": "1920",
+        "h": "1101",
+        "caption": "The switcher screen in Basel. Every chamber is on camera, and the live one is outlined in red",
+        "alt": "Screen divided into labeled camera views, one for each chamber"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "1280/720",
+        "src": "assets/img/mai-water-960x540.webp",
+        "srcset": "assets/img/mai-water-960x540.webp 1x, assets/img/mai-water-1280x720.webp 2x",
+        "zoom": "assets/img/mai-water-1280x720.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "Water chamber",
+        "alt": "Person in a white lab coat standing by tall glass vessels while three others sit and watch"
+      },
+      {
+        "type": "image",
+        "aspect": "1280/720",
+        "src": "assets/img/mai-exercise-960x540.webp",
+        "srcset": "assets/img/mai-exercise-960x540.webp 1x, assets/img/mai-exercise-1280x720.webp 2x",
+        "zoom": "assets/img/mai-exercise-1280x720.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "Exercise chamber",
+        "alt": "Four people in white lab coats lying on the floor below a screen"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "1280/720",
+        "src": "assets/img/mai-gaze-960x540.webp",
+        "srcset": "assets/img/mai-gaze-960x540.webp 1x, assets/img/mai-gaze-1280x720.webp 2x",
+        "zoom": "assets/img/mai-gaze-1280x720.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "Pairs of visitors sit and look into each other’s eyes",
+        "alt": "People in white lab coats facing each other in tall wooden chairs"
+      },
+      {
+        "type": "image",
+        "aspect": "1280/720",
+        "src": "assets/img/mai-luminosity-960x540.webp",
+        "srcset": "assets/img/mai-luminosity-960x540.webp 1x, assets/img/mai-luminosity-1280x720.webp 2x",
+        "zoom": "assets/img/mai-luminosity-1280x720.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "Luminosity chamber",
+        "alt": "Four people in white lab coats lying on low beds"
+      },
+      {
+        "type": "image",
+        "aspect": "1280/720",
+        "src": "assets/img/mai-writing-960x540.webp",
+        "srcset": "assets/img/mai-writing-960x540.webp 1x, assets/img/mai-writing-1280x720.webp 2x",
+        "zoom": "assets/img/mai-writing-1280x720.webp",
+        "w": "960",
+        "h": "540",
+        "caption": "Writing chamber",
+        "alt": "People writing at lit desks in a dark room"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "2880/2160",
         "src": "assets/img/mai-chamber-960x720.webp",
         "srcset": "assets/img/mai-chamber-960x720.webp 1x, assets/img/mai-chamber-1920x1440.webp 2x",
@@ -155,6 +227,16 @@
     },
     {
       "type": "image",
+      "aspect": "1920/1253",
+      "src": "assets/img/mai-dev-readers-960x626.webp",
+      "zoom": "assets/img/mai-dev-readers-1920x1253.webp",
+      "w": "960",
+      "h": "626",
+      "caption": "Five RFID readers being assembled",
+      "alt": "Row of five circuit boards joined by rainbow-colored cables, each with an antenna"
+    },
+    {
+      "type": "image",
       "aspect": "960/720",
       "src": "assets/img/mai-dev-reader-960x720.webp",
       "zoom": "assets/img/mai-dev-reader-1920x1440.webp",
@@ -162,6 +244,16 @@
       "h": "720",
       "caption": "Inside an RFID reader",
       "alt": "Open black box on carpet holding small circuit boards joined by orange and yellow wires"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/mai-dev-unit-960x720.webp",
+      "zoom": "assets/img/mai-dev-unit-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "A finished reader opened up",
+      "alt": "Open black box with two circuit boards joined by a rainbow-colored cable"
     },
     {
       "type": "image",
@@ -192,6 +284,26 @@
       "h": "720",
       "caption": "Camera fixed to the fabric wall of a chamber",
       "alt": "Small camera in a clear housing, held out from a pink-lit fabric wall"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/mai-dev-cameras-960x720.webp",
+      "zoom": "assets/img/mai-dev-cameras-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "The cameras packed for travel",
+      "alt": "Seven small cameras in a box divided by blue foam"
+    },
+    {
+      "type": "image",
+      "aspect": "1440/1920",
+      "src": "assets/img/mai-dev-packed-720x960.webp",
+      "zoom": "assets/img/mai-dev-packed-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "The whole streaming system, packed",
+      "alt": "Black equipment case on top of two gray storage bins"
     }
   ]
 }

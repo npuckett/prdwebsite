@@ -205,6 +205,16 @@
     },
     {
       "type": "image",
+      "aspect": "1440/1920",
+      "src": "assets/img/field-condition-dev-workshop-720x960.webp",
+      "zoom": "assets/img/field-condition-dev-workshop-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "The mower on a workshop table",
+      "alt": "Tall metal frame on two wheels, with an orange cutting motor and a laptop on top"
+    },
+    {
+      "type": "image",
       "aspect": "720/960",
       "src": "assets/img/field-condition-dev-lawn-720x960.webp",
       "zoom": "assets/img/field-condition-dev-lawn-1440x1920.webp",

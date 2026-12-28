@@ -58,6 +58,29 @@
     ],
     [
       {
+        "type": "image",
+        "aspect": "1920/2880",
+        "src": "assets/img/robotic-folding-above-640x960.webp",
+        "srcset": "assets/img/robotic-folding-above-640x960.webp 1x, assets/img/robotic-folding-above-1280x1920.webp 2x",
+        "zoom": "assets/img/robotic-folding-above-1920x2880.webp",
+        "w": "640",
+        "h": "960",
+        "caption": "The three arms from above, with a flat sheet ready to fold",
+        "alt": "Small robot arms lit from one side around an oval sheet on a dark table"
+      },
+      {
+        "type": "image",
+        "aspect": "960/720",
+        "src": "assets/img/robotic-folding-dev-metal-960x720.webp",
+        "zoom": "assets/img/robotic-folding-dev-metal-1824x1368.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "Folded metal test piece",
+        "alt": "Round piece of shiny sheet metal folded along curved lines, on a wooden table"
+      }
+    ],
+    [
+      {
         "type": "video",
         "aspect": "640/480",
         "src": "assets/video/0QcuRjeRiJ2eTt8yAamZiv.mp4",
@@ -85,16 +108,6 @@
       "h": "720",
       "caption": "The robot arms on the bench",
       "alt": "Several small robot arms on a wooden stand above a row of switches and cables"
-    },
-    {
-      "type": "image",
-      "aspect": "960/720",
-      "src": "assets/img/robotic-folding-dev-metal-960x720.webp",
-      "zoom": "assets/img/robotic-folding-dev-metal-1824x1368.webp",
-      "w": "960",
-      "h": "720",
-      "caption": "Folded metal test piece",
-      "alt": "Round piece of shiny sheet metal folded along curved lines, on a wooden table"
     }
   ]
 }

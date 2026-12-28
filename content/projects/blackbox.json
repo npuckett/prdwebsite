@@ -118,6 +118,26 @@
   "dev": [
     {
       "type": "image",
+      "aspect": "1280/800",
+      "src": "assets/img/blackbox-dev-scales-960x600.webp",
+      "zoom": "assets/img/blackbox-dev-scales-1280x800.webp",
+      "w": "960",
+      "h": "600",
+      "caption": "Three ways to cure a sheet. In a factory, the sheet would move past a fixed light. Here, the light moves and the sheet stays still",
+      "alt": "Diagram comparing lab, factory and prototype scales, with yellow sheets and gray light bars"
+    },
+    {
+      "type": "image",
+      "aspect": "611/481",
+      "src": "assets/img/blackbox-dev-drawing-611x481.webp",
+      "zoom": "assets/img/blackbox-dev-drawing-611x481.webp",
+      "w": "611",
+      "h": "481",
+      "caption": "Drawings of the machine and its parts",
+      "alt": "Four drawings of a long box on legs, with its parts laid out"
+    },
+    {
+      "type": "image",
       "aspect": "960/568",
       "src": "assets/img/blackbox-dev-leds-960x568.webp",
       "zoom": "assets/img/blackbox-dev-leds-1920x1137.webp",

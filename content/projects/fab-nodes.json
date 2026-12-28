@@ -27,6 +27,19 @@
     [
       {
         "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/fab-nodes-machine-1920x1440.webp",
+        "srcset": "assets/img/fab-nodes-machine-1920x1440.webp 1x, assets/img/fab-nodes-machine-2880x2160.webp 1.5x",
+        "zoom": "assets/img/fab-nodes-machine-2880x2160.webp",
+        "w": "1920",
+        "h": "1440",
+        "caption": "The folding machine, with its folded notes on the wall behind",
+        "alt": "White 3D-printed machine with two servo motors on a table, rows of yellow sticky notes on the wall behind"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "4/3",
         "src": "assets/img/ePm5qyvQpExeTFZFjPvZPl-480x360.webp",
         "srcset": "assets/img/ePm5qyvQpExeTFZFjPvZPl-480x360.webp 1x, assets/img/ePm5qyvQpExeTFZFjPvZPl-960x720.webp 2x",
@@ -73,14 +86,35 @@
     [
       {
         "type": "image",
-        "aspect": "611/356",
-        "src": "assets/img/e9cTjtqXS49e30TNwKbsbK-611x356.webp",
-        "srcset": "assets/img/e9cTjtqXS49e30TNwKbsbK-611x356.webp 1x, assets/img/e9cTjtqXS49e30TNwKbsbK-915x534.webp 1.5x",
-        "zoom": "assets/img/e9cTjtqXS49e30TNwKbsbK-1200x700.webp",
-        "w": "611",
-        "h": "356",
-        "caption": "Folded notes from the side",
-        "alt": "Rows of folded yellow sticky notes on a white wall, seen from the side"
+        "aspect": "1023/763",
+        "src": "assets/img/fab-nodes-input-960x716.webp",
+        "srcset": "assets/img/fab-nodes-input-960x716.webp 1x, assets/img/fab-nodes-input-1023x763.webp 2x",
+        "zoom": "assets/img/fab-nodes-input-1023x763.webp",
+        "w": "960",
+        "h": "716",
+        "caption": "The grayscale drawing sent to the machine. Each square is one note",
+        "alt": "Ten by ten grid of gray squares, white in the middle and dark at the corners"
+      },
+      {
+        "type": "image",
+        "aspect": "2845/2544",
+        "src": "assets/img/fab-nodes-wall-960x858.webp",
+        "srcset": "assets/img/fab-nodes-wall-960x858.webp 1x, assets/img/fab-nodes-wall-1920x1717.webp 2x",
+        "zoom": "assets/img/fab-nodes-wall-2845x2544.webp",
+        "w": "960",
+        "h": "858",
+        "caption": "The folded notes on the wall. The gray value of each square sets the angle of the fold",
+        "alt": "Yellow sticky notes on a white wall, folded to different angles and seen from the side"
+      }
+    ],
+    [
+      {
+        "type": "video",
+        "aspect": "640/480",
+        "src": "assets/video/iX9h0bZPwXGg3HGbZ5J28k.mp4",
+        "poster": "assets/img/iPu6nlsR008diznuNI2q81-476x357.webp",
+        "caption": "The machine folding a sticky note",
+        "alt": "Tabletop machine of 3D-printed arms and servo motors, holding a yellow sticky note"
       },
       {
         "type": "image",
@@ -96,27 +130,6 @@
     ],
     [
       {
-        "type": "video",
-        "aspect": "640/480",
-        "src": "assets/video/iX9h0bZPwXGg3HGbZ5J28k.mp4",
-        "poster": "assets/img/iPu6nlsR008diznuNI2q81-476x357.webp",
-        "caption": "The machine folding a sticky note",
-        "alt": "Tabletop machine of 3D-printed arms and servo motors, holding a yellow sticky note"
-      },
-      {
-        "type": "image",
-        "aspect": "4/3",
-        "src": "assets/img/i3s6cIu4EmhcysPNJt0GMk-476x357.webp",
-        "srcset": "assets/img/i3s6cIu4EmhcysPNJt0GMk-476x357.webp 1x, assets/img/i3s6cIu4EmhcysPNJt0GMk-952x714.webp 2x",
-        "zoom": "assets/img/i3s6cIu4EmhcysPNJt0GMk-1600x1200.webp",
-        "w": "476",
-        "h": "357",
-        "caption": "Computer model of the linear actuator",
-        "alt": "Computer model of a linear actuator with a red motor block, green linked arm and wooden rail"
-      }
-    ],
-    [
-      {
         "type": "image",
         "aspect": "640/221",
         "src": "assets/img/ldUSAKNyxmKgnCyOXSRqgJ-1920x663.webp",
@@ -128,5 +141,66 @@
         "alt": "Single row of ten yellow sticky notes, each folded to a different height"
       }
     ]
+  ],
+  "dev": [
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/fab-nodes-dev-first-960x720.webp",
+      "zoom": "assets/img/fab-nodes-dev-first-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Building the first version",
+      "alt": "White printed parts and a servo motor on a desk, held by a wooden bracket"
+    },
+    {
+      "type": "video",
+      "aspect": "640/480",
+      "src": "assets/video/fab-nodes-loading.mp4",
+      "poster": "assets/img/fab-nodes-loading-640x480.webp",
+      "caption": "Notes loaded by hand, then folded one at a time",
+      "alt": "Hands placing yellow sticky notes into a small printed machine"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/fab-nodes-dev-arm-960x720.webp",
+      "zoom": "assets/img/fab-nodes-dev-arm-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "One of the printed arms and its servo",
+      "alt": "White printed arm bolted to a black servo motor"
+    },
+    {
+      "type": "image",
+      "aspect": "1440/1920",
+      "src": "assets/img/fab-nodes-dev-arduino-720x960.webp",
+      "zoom": "assets/img/fab-nodes-dev-arduino-1440x1920.webp",
+      "w": "720",
+      "h": "960",
+      "caption": "Third version of the machine, wired to its Arduino",
+      "alt": "Printed folding machine on a white desk beside a circuit board and breadboard"
+    },
+    {
+      "type": "image",
+      "aspect": "4/3",
+      "src": "assets/img/i3s6cIu4EmhcysPNJt0GMk-476x357.webp",
+      "srcset": "assets/img/i3s6cIu4EmhcysPNJt0GMk-476x357.webp 1x, assets/img/i3s6cIu4EmhcysPNJt0GMk-952x714.webp 2x",
+      "zoom": "assets/img/i3s6cIu4EmhcysPNJt0GMk-1600x1200.webp",
+      "w": "476",
+      "h": "357",
+      "caption": "Computer model of the linear actuator",
+      "alt": "Computer model of a linear actuator with a red motor block, green linked arm and wooden rail"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1439",
+      "src": "assets/img/fab-nodes-dev-frame-960x720.webp",
+      "zoom": "assets/img/fab-nodes-dev-frame-1920x1439.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Computer model of the printed frame",
+      "alt": "Gray frame with a green linkage inside"
+    }
   ]
 }

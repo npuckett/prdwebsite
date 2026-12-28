@@ -49,6 +49,43 @@
     [
       {
         "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/stemcloud-visitor-1920x1440.webp",
+        "srcset": "assets/img/stemcloud-visitor-1920x1440.webp 1x, assets/img/stemcloud-visitor-2880x2160.webp 1.5x",
+        "zoom": "assets/img/stemcloud-visitor-2880x2160.webp",
+        "w": "1920",
+        "h": "1440",
+        "caption": "A visitor inside the installation",
+        "alt": "Boy looking up from an opening among clear bulbs of pale green water and white-capped tubes"
+      }
+    ],
+    [
+      {
+        "type": "image",
+        "aspect": "1224/1632",
+        "src": "assets/img/stemcloud-dark-720x960.webp",
+        "srcset": "assets/img/stemcloud-dark-720x960.webp 1x, assets/img/stemcloud-dark-1224x1632.webp 2x",
+        "zoom": "assets/img/stemcloud-dark-1224x1632.webp",
+        "w": "720",
+        "h": "960",
+        "caption": "The cloud lit from below",
+        "alt": "Clear bulbs and tubes stacked into a cloud and lit from below in a dark room, some holding green water"
+      },
+      {
+        "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/stemcloud-tubes-720x960.webp",
+        "srcset": "assets/img/stemcloud-tubes-720x960.webp 1x, assets/img/stemcloud-tubes-1440x1920.webp 2x",
+        "zoom": "assets/img/stemcloud-tubes-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "caption": "Visitors blow into the tubes to feed CO2 to the algae",
+        "alt": "View up through bundles of clear tubes running between bulbs of pale green water, with red lights glowing among them"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "4/3",
         "src": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-960x720.webp",
         "srcset": "assets/img/bJjCnjyMGeRcAOjIn2nbgD-960x720.webp 1x, assets/img/bJjCnjyMGeRcAOjIn2nbgD-1440x1080.webp 1.5x",
@@ -57,6 +94,17 @@
         "h": "720",
         "caption": "Algae growing in one of the units",
         "alt": "Clear container half filled with bright green algae"
+      },
+      {
+        "type": "image",
+        "aspect": "2880/2160",
+        "src": "assets/img/stemcloud-inside-960x720.webp",
+        "srcset": "assets/img/stemcloud-inside-960x720.webp 1x, assets/img/stemcloud-inside-1920x1440.webp 2x",
+        "zoom": "assets/img/stemcloud-inside-2880x2160.webp",
+        "w": "960",
+        "h": "720",
+        "caption": "The LEDs at work among the tubes",
+        "alt": "Dense cloud of clear plastic tubes with white caps, dotted with glowing red lights, above a woven floor"
       },
       {
         "type": "image",
@@ -74,13 +122,43 @@
   "dev": [
     {
       "type": "image",
-      "aspect": "4/3",
-      "src": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
-      "zoom": "assets/img/8i42hWqn7ybfRUFbdcqZKI-500x375.webp",
-      "w": "500",
-      "h": "375",
-      "alt": "Breadboard with clear LEDs, two of them lit red, wired to a circuit board with green terminals",
-      "caption": "Testing the LEDs"
+      "aspect": "1920/1440",
+      "src": "assets/img/stemcloud-dev-leds-960x720.webp",
+      "zoom": "assets/img/stemcloud-dev-leds-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Testing the LEDs",
+      "alt": "Breadboard with clear LEDs, two of them lit red, wired to a circuit board with green terminals"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/stemcloud-dev-unit-960x720.webp",
+      "zoom": "assets/img/stemcloud-dev-unit-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "One unit wired up on the desk",
+      "alt": "Clear plastic unit with thick tubes, one glowing red, connected to a small breadboard and a laptop on a wooden desk"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/stemcloud-dev-tester-960x720.webp",
+      "zoom": "assets/img/stemcloud-dev-tester-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "A battery-powered tester",
+      "alt": "Small black circuit board with a 9-volt battery strapped to one end and a clear LED at the other"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/stemcloud-dev-control-960x720.webp",
+      "zoom": "assets/img/stemcloud-dev-control-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "The control electronics connected to a group of units",
+      "alt": "Desk with a black box of wiring joined to a stack of clear units and tubes, beside a laptop showing program code"
     }
   ]
 }

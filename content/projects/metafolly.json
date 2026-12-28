@@ -94,6 +94,41 @@
     [
       {
         "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/metafolly-front-720x960.webp",
+        "srcset": "assets/img/metafolly-front-720x960.webp 1x, assets/img/metafolly-front-1440x1920.webp 2x",
+        "zoom": "assets/img/metafolly-front-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "caption": "The installation in the gallery",
+        "alt": "White faceted form standing on a black base in a gallery, with cables running down to the floor"
+      },
+      {
+        "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/metafolly-opening-720x960.webp",
+        "srcset": "assets/img/metafolly-opening-720x960.webp 1x, assets/img/metafolly-opening-1440x1920.webp 2x",
+        "zoom": "assets/img/metafolly-opening-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "caption": "Looking through the opening",
+        "alt": "Round opening in a skin of folded white panels, framed by cables"
+      },
+      {
+        "type": "image",
+        "aspect": "2160/2880",
+        "src": "assets/img/metafolly-tube-720x960.webp",
+        "srcset": "assets/img/metafolly-tube-720x960.webp 1x, assets/img/metafolly-tube-1440x1920.webp 2x",
+        "zoom": "assets/img/metafolly-tube-2160x2880.webp",
+        "w": "720",
+        "h": "960",
+        "caption": "A buzzer in its clear tube, held by the folded panels",
+        "alt": "Black wrapped buzzer at the top of a clear tube between cut white panels"
+      }
+    ],
+    [
+      {
+        "type": "image",
         "aspect": "2880/2160",
         "src": "assets/img/metafolly-panels-960x720.webp",
         "srcset": "assets/img/metafolly-panels-960x720.webp 1x, assets/img/metafolly-panels-1920x1440.webp 2x",
@@ -145,6 +180,34 @@
   "dev": [
     {
       "type": "image",
+      "aspect": "1534/1920",
+      "src": "assets/img/metafolly-dev-bench-767x960.webp",
+      "zoom": "assets/img/metafolly-dev-bench-1534x1920.webp",
+      "w": "767",
+      "h": "960",
+      "caption": "First network of buzzers and sensors on a table",
+      "alt": "Small circuit boards and taped-down cables spread across a table"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/metafolly-dev-tablet-960x720.webp",
+      "zoom": "assets/img/metafolly-dev-tablet-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Early tablet interface, with a map of the buzzers",
+      "alt": "Hand holding a tablet that shows a field of dots, two of them colored"
+    },
+    {
+      "type": "video",
+      "aspect": "640/480",
+      "src": "assets/video/metafolly-wireless-test.mp4",
+      "poster": "assets/img/metafolly-wireless-test-640x480.webp",
+      "caption": "First wireless test. The tablet sets the brightness of a light",
+      "alt": "Thumb moving a slider on a tablet while a red light on a circuit board brightens"
+    },
+    {
+      "type": "image",
       "aspect": "960/720",
       "src": "assets/img/metafolly-dev-wall-960x720.webp",
       "zoom": "assets/img/metafolly-dev-wall-1920x1440.webp",
@@ -152,6 +215,16 @@
       "h": "720",
       "caption": "Wall test of a chain of nodes",
       "alt": "Small circuit boards taped in a column on a white wall, with thin wires branching to sensors on either side"
+    },
+    {
+      "type": "image",
+      "aspect": "1920/1440",
+      "src": "assets/img/metafolly-dev-tablet-wall-960x720.webp",
+      "zoom": "assets/img/metafolly-dev-tablet-wall-1920x1440.webp",
+      "w": "960",
+      "h": "720",
+      "caption": "Testing the tablet controls with the wall mock-up",
+      "alt": "Hand holding a tablet labeled meta-folly in front of circuit boards taped to a wall"
     },
     {
       "type": "image",
