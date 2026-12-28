@@ -211,10 +211,28 @@
       ]
     },
     {
+      "year": "2025",
+      "type": "Projects in books",
+      "title": "Make: Wearable Electronics, 2nd Edition",
+      "venue": "Make Community",
+      "projects": [
+        "rur"
+      ]
+    },
+    {
       "year": "2015",
       "type": "Projects in books",
       "title": "Building Dynamics: Exploring Architecture of Change",
       "venue": "Routledge",
+      "projects": [
+        "responsive-polymers"
+      ]
+    },
+    {
+      "year": "2014",
+      "type": "Projects in books",
+      "title": "Make: Wearable Electronics",
+      "venue": "Maker Media",
       "projects": [
         "responsive-polymers"
       ]
