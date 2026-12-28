@@ -152,16 +152,16 @@ function card(p, depth) {
 }
 
 /** Side list that filters the sheet next to it. */
-function filterList(label, total, entries) {
-  const button = (id, text, count, on) =>
-    `<button type="button" data-filter="${esc(id)}" aria-pressed="${on}">${esc(text)}${count == null ? '' : ` <span>${count}</span>`}</button>`;
+function filterList(label, entries) {
+  const button = (id, text, on) =>
+    `<button type="button" data-filter="${esc(id)}" aria-pressed="${on}">${esc(text)}</button>`;
   return `      <nav class="side" aria-label="${esc(label)}">
         <ul>
-          <li>${button('', 'All', total, true)}</li>
+          <li>${button('', 'All', true)}</li>
 ${entries
   .map(
     (e) =>
-      `          <li>${button(e.id, e.label, e.count, false)}${e.href ? `<a class="meta" href="${esc(e.href)}">View project →</a>` : ''}</li>`
+      `          <li>${button(e.id, e.label, false)}${e.href ? `<a class="meta" href="${esc(e.href)}">View project →</a>` : ''}</li>`
   )
   .join('\n')}
         </ul>
@@ -597,10 +597,9 @@ function renderTools() {
       <h1 class="sr-only">Tools</h1>
 ${filterList(
   'Filter by type',
-  tools.index.length,
   tools.types
-    .map((type) => ({ id: slugify(type), label: type, count: tools.index.filter((t) => t.type === type).length }))
-    .filter((e) => e.count)
+    .filter((type) => tools.index.some((t) => t.type === type))
+    .map((type) => ({ id: slugify(type), label: type }))
 )}
       <ol class="sheet sheet--tools">
 ${ordered.map((t) => toolCell(t, depth)).join('\n')}
@@ -632,8 +631,7 @@ function renderDrawings() {
       <h1 class="sr-only">Drawings</h1>
 ${filterList(
   'Filter by project',
-  groups.reduce((n, g) => n + g.items.length, 0),
-  groups.map((g) => ({ id: g.id, label: g.title, count: g.items.length, href: g.href }))
+  groups.map((g) => ({ id: g.id, label: g.title, href: g.href }))
 )}
       <div class="sheet">
 ${groups.flatMap((g) => g.items.map((it) => tile(it, depth, g))).join('\n')}
@@ -667,6 +665,7 @@ function publicationRow(p, depth) {
   return `        <li id="${slugify(p.title)}" class="pub" data-group="${slugify(p.type)}">
           <p class="meta">${esc(p.year)}</p>
           <div class="pub-text">
+            <p class="pub-type meta">${esc(p.label || publications.typeLabels[p.type])}</p>
             <h2>${title}</h2>
 ${p.authors ? `            <p>${esc(p.authors.join(', '))}</p>\n` : ''}            <p class="pub-venue">${venue.join(', ')}</p>
 ${thesis}          </div>
@@ -677,6 +676,7 @@ function renderPublications() {
   const depth = 1;
   for (const p of publications.items) {
     if (!publications.types.includes(p.type)) throw new Error(`publications: "${p.title}" has type "${p.type}", not in types`);
+    if (!publications.typeLabels[p.type]) throw new Error(`publications: type "${p.type}" has no entry in typeLabels`);
     for (const s of p.projects || []) {
       if (!projects.has(s)) throw new Error(`publications: "${p.title}" names unknown project "${s}"`);
     }
@@ -692,7 +692,6 @@ function renderPublications() {
       <h1 class="sr-only">Publications</h1>
 ${filterList(
   'Filter by type',
-  null,
   publications.types.map((type) => ({ id: slugify(type), label: type }))
 )}
       <ol class="sheet sheet--pubs">

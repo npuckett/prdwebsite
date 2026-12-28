@@ -8,6 +8,13 @@
     "Articles and catalogues",
     "Projects in books"
   ],
+  "typeLabels": {
+    "Papers": "Paper",
+    "Graduate advisee papers": "Graduate advisee paper",
+    "Book chapters": "Book chapter",
+    "Articles and catalogues": "Article",
+    "Projects in books": "Project in a book"
+  },
   "items": [
     {
       "year": "2026",
@@ -221,6 +228,7 @@
     {
       "year": "2012",
       "type": "Articles and catalogues",
+      "label": "Exhibition catalogue",
       "title": "The Sideshow",
       "authors": [
         "Nick Puckett"

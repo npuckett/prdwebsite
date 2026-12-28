@@ -93,7 +93,6 @@ ul {
 .meta,
 figcaption,
 .credits dt,
-.side span,
 .tile-label,
 .site-footer {
   font: 400 12.5px/1.5 var(--mono);
@@ -206,11 +205,6 @@ main,
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 5px;
-}
-
-.side span {
-  display: inline-block;
-  margin-left: 4px;
 }
 
 /* The link to a project appears once its drawings are chosen. */
@@ -837,6 +831,17 @@ figcaption {
   font-size: 15px;
   line-height: 1.4;
   color: #333;
+}
+
+/* What kind of publication it is; not needed once one type is chosen. */
+.pub-text .pub-type {
+  padding: 0 0 5px;
+  font: 400 12.5px/1.5 var(--mono);
+  color: var(--fg);
+}
+
+.sheet.is-filtered .pub-type {
+  display: none;
 }
 
 .nowrap {

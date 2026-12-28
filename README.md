@@ -100,7 +100,8 @@ first on `/publications` and filtered by `type` (one of `types`). `projects`
 lists the works a publication covers; each of those pages gets a Publications
 credit linking back to it, so don't write that credit by hand. `authors`,
 `editors`, `pages` and `link` are optional; use a DOI for `link` where one
-exists.
+exists. Each entry shows its type above the title, worded by `typeLabels`;
+set `label` on an item to word it differently.
 
 **Drawings.** `drawings.json` is a flat `items` list. Give an item a
 `project` slug and it can be filtered by that project on `/drawings` and is
