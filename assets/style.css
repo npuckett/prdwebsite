@@ -1095,6 +1095,10 @@ figcaption {
   .sheet--tools:not(.is-filtered) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  /* A link to one tool stops below the row of filters. */
+  .sheet--tools .tool {
+    scroll-margin-top: 44px;
+  }
   .page-block {
     grid-template-columns: minmax(0, 1fr);
   }

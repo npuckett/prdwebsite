@@ -413,7 +413,8 @@ function publicationsCredit(slug, depth) {
   };
 }
 
-const toolsUsed = (slug) => tools.index.filter((t) => (t.usedIn || []).includes(slug));
+/** The tools a project used, newest first. */
+const toolsUsed = (slug) => newestFirst(tools.index.filter((t) => (t.usedIn || []).includes(slug)));
 
 /** Index rows that name this project in `usedIn` become a Tools credit. */
 function toolsCredit(slug, depth) {

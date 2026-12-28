@@ -30,6 +30,9 @@
       "stack": "Python / HTML / ArtNet",
       "year": "2026–",
       "description": "Lighting effects controls for multi-devices over Wi-Fi",
+      "usedIn": [
+        "rur"
+      ],
       "repo": "https://github.com/socialbodylab/PrimusV3",
       "link": "https://github.com/socialbodylab/PrimusV3/releases/latest",
       "image": {
@@ -43,8 +46,14 @@
       "stack": "Python / HTML / Arduino",
       "year": "2026",
       "description": "Sound playback and cue control for wearable audio devices over Wi-Fi",
+      "usedIn": [
+        "rur"
+      ],
       "repo": "https://github.com/socialbodylab/PrimusV3",
-      "link": "https://github.com/socialbodylab/PrimusV3/releases/latest"
+      "link": "https://github.com/socialbodylab/PrimusV3/releases/latest",
+      "image": {
+        "src": "assets/img/tool-radius-central-1280x640.webp"
+      }
     },
     {
       "name": "UR Robot Bridge",
@@ -562,6 +571,9 @@
       "stack": "",
       "year": "2026",
       "description": "Wireless, modular RGB LED controller via ArtNet",
+      "usedIn": [
+        "rur"
+      ],
       "repo": "https://github.com/socialbodylab/PrimusV3",
       "credits": [
         {
@@ -571,6 +583,34 @@
       ],
       "image": {
         "src": "assets/img/tool-primus-node-1280x640.webp"
+      }
+    },
+    {
+      "name": "Primus",
+      "kind": "hardware",
+      "type": "Lighting & Show Control",
+      "stack": "Arduino / OSC",
+      "year": "2022",
+      "description": "LED badges and collars for costumes, lit over Wi-Fi; precursor to PrimusNode",
+      "usedIn": [
+        "rur"
+      ],
+      "image": {
+        "src": "assets/img/tool-primus-1280x640.webp"
+      }
+    },
+    {
+      "name": "Radius",
+      "kind": "hardware",
+      "type": "Lighting & Show Control",
+      "stack": "Arduino / OSC",
+      "year": "2022",
+      "description": "Wearable speakers that play stored sounds on cue over Wi-Fi",
+      "usedIn": [
+        "rur"
+      ],
+      "image": {
+        "src": "assets/img/tool-radius-1280x640.webp"
       }
     },
     {
